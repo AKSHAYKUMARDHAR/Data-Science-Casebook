@@ -1,0 +1,335 @@
+{
+  "files": {
+    "2026-06": {
+      "bytes": 506800012,
+      "rows_in_file": 20775868,
+      "trips_kept": 20774627
+    },
+    "2026-07": {
+      "bytes": 511176663,
+      "rows_in_file": 20921249,
+      "trips_kept": 20920004
+    },
+    "2026-08": {
+      "bytes": 502392134,
+      "rows_in_file": 20493480,
+      "trips_kept": 20492356
+    },
+    "2026-09": {
+      "bytes": 509720685,
+      "rows_in_file": 20987681,
+      "trips_kept": 20986636
+    }
+  },
+  "part1": {
+    "zones": 150,
+    "share_of_summer_pickups_in_these_zones": 0.8625883096732119,
+    "train_hours": 1536,
+    "test_hours": 720,
+    "test_pickups": 18126077,
+    "wape": {
+      "B1 last week": 0.16145843361473086,
+      "B2 four-week average": 0.14433506489021314,
+      "B3 weighted four weeks": 0.14186220769116228,
+      "LightGBM": 0.14381298495654463
+    },
+    "total_bias": {
+      "B1 last week": -0.02316298226030933,
+      "B2 four-week average": -0.04906966355709508,
+      "B3 weighted four weeks": -0.04174359956652518,
+      "LightGBM": -0.06503495839030404
+    },
+    "gate1": {
+      "best_baseline": "B3 weighted four weeks",
+      "relative_improvement": -0.013751211807088382,
+      "ci90": [
+        -0.037292172261503484,
+        0.008562406243103978
+      ],
+      "improvement_at_least_10pct": false,
+      "ci_above_zero": false,
+      "total_within_5pct": false,
+      "passed": false
+    },
+    "wape_labor_day": {
+      "B1 last week": 0.31609411885355015,
+      "B2 four-week average": 0.3096437115061107,
+      "B3 weighted four weeks": 0.30684197759243953,
+      "LightGBM": 0.28163577708328474
+    },
+    "zones_where_model_beats_best_baseline": 79
+  },
+  "part2": {
+    "eligible_mornings": {
+      "june_to_august": 64,
+      "september": 21
+    },
+    "gate2": {
+      "summer_top20_still_in_september_top20": 19,
+      "needed": 14,
+      "passed": true
+    },
+    "top20_june_to_august": [
+      {
+        "pu": 205,
+        "do": 130,
+        "per_morning": 87.125,
+        "in_sept_top20": true,
+        "sept_per_morning": 89.238,
+        "median_miles": 2.821,
+        "median_minutes": 15.267,
+        "median_base_fare_usd": 17.77,
+        "shared_request_share": 0.01,
+        "from": "Saint Albans",
+        "to": "Jamaica"
+      },
+      {
+        "pu": 10,
+        "do": 130,
+        "per_morning": 71.875,
+        "in_sept_top20": true,
+        "sept_per_morning": 78.095,
+        "median_miles": 2.46,
+        "median_minutes": 14.15,
+        "median_base_fare_usd": 16.06,
+        "shared_request_share": 0.008,
+        "from": "Baisley Park",
+        "to": "Jamaica"
+      },
+      {
+        "pu": 231,
+        "do": 246,
+        "per_morning": 68.719,
+        "in_sept_top20": true,
+        "sept_per_morning": 75.524,
+        "median_miles": 2.9,
+        "median_minutes": 14.733,
+        "median_base_fare_usd": 22.765,
+        "shared_request_share": 0.002,
+        "from": "TriBeCa/Civic Center",
+        "to": "West Chelsea/Hudson Yards"
+      },
+      {
+        "pu": 216,
+        "do": 130,
+        "per_morning": 61.969,
+        "in_sept_top20": true,
+        "sept_per_morning": 62.714,
+        "median_miles": 2.61,
+        "median_minutes": 16.0,
+        "median_base_fare_usd": 17.01,
+        "shared_request_share": 0.012,
+        "from": "South Ozone Park",
+        "to": "Jamaica"
+      },
+      {
+        "pu": 14,
+        "do": 228,
+        "per_morning": 51.906,
+        "in_sept_top20": true,
+        "sept_per_morning": 56.0,
+        "median_miles": 2.57,
+        "median_minutes": 12.783,
+        "median_base_fare_usd": 15.44,
+        "shared_request_share": 0.003,
+        "from": "Bay Ridge",
+        "to": "Sunset Park West"
+      },
+      {
+        "pu": 127,
+        "do": 244,
+        "per_morning": 48.5,
+        "in_sept_top20": true,
+        "sept_per_morning": 48.952,
+        "median_miles": 3.17,
+        "median_minutes": 14.733,
+        "median_base_fare_usd": 17.93,
+        "shared_request_share": 0.002,
+        "from": "Inwood",
+        "to": "Washington Heights South"
+      },
+      {
+        "pu": 76,
+        "do": 35,
+        "per_morning": 48.312,
+        "in_sept_top20": true,
+        "sept_per_morning": 53.81,
+        "median_miles": 2.66,
+        "median_minutes": 14.825,
+        "median_base_fare_usd": 16.115,
+        "shared_request_share": 0.033,
+        "from": "East New York",
+        "to": "Brownsville"
+      },
+      {
+        "pu": 191,
+        "do": 130,
+        "per_morning": 47.203,
+        "in_sept_top20": true,
+        "sept_per_morning": 50.714,
+        "median_miles": 3.34,
+        "median_minutes": 15.667,
+        "median_base_fare_usd": 18.8,
+        "shared_request_share": 0.008,
+        "from": "Queens Village",
+        "to": "Jamaica"
+      },
+      {
+        "pu": 231,
+        "do": 161,
+        "per_morning": 47.203,
+        "in_sept_top20": true,
+        "sept_per_morning": 43.905,
+        "median_miles": 3.92,
+        "median_minutes": 27.833,
+        "median_base_fare_usd": 41.15,
+        "shared_request_share": 0.003,
+        "from": "TriBeCa/Civic Center",
+        "to": "Midtown Center"
+      },
+      {
+        "pu": 76,
+        "do": 39,
+        "per_morning": 46.062,
+        "in_sept_top20": true,
+        "sept_per_morning": 48.714,
+        "median_miles": 3.0,
+        "median_minutes": 14.05,
+        "median_base_fare_usd": 16.205,
+        "shared_request_share": 0.027,
+        "from": "East New York",
+        "to": "Canarsie"
+      },
+      {
+        "pu": 156,
+        "do": 23,
+        "per_morning": 43.984,
+        "in_sept_top20": true,
+        "sept_per_morning": 55.571,
+        "median_miles": 3.17,
+        "median_minutes": 10.567,
+        "median_base_fare_usd": 13.73,
+        "shared_request_share": 0.011,
+        "from": "Mariners Harbor",
+        "to": "Bloomfield/Emerson Hill"
+      },
+      {
+        "pu": 39,
+        "do": 76,
+        "per_morning": 42.562,
+        "in_sept_top20": true,
+        "sept_per_morning": 47.619,
+        "median_miles": 2.82,
+        "median_minutes": 13.667,
+        "median_base_fare_usd": 16.04,
+        "shared_request_share": 0.033,
+        "from": "Canarsie",
+        "to": "East New York"
+      },
+      {
+        "pu": 42,
+        "do": 75,
+        "per_morning": 41.641,
+        "in_sept_top20": true,
+        "sept_per_morning": 41.524,
+        "median_miles": 2.76,
+        "median_minutes": 16.217,
+        "median_base_fare_usd": 17.02,
+        "shared_request_share": 0.019,
+        "from": "Central Harlem North",
+        "to": "East Harlem South"
+      },
+      {
+        "pu": 239,
+        "do": 161,
+        "per_morning": 41.234,
+        "in_sept_top20": true,
+        "sept_per_morning": 40.524,
+        "median_miles": 2.48,
+        "median_minutes": 16.5,
+        "median_base_fare_usd": 23.55,
+        "shared_request_share": 0.016,
+        "from": "Upper West Side South",
+        "to": "Midtown Center"
+      },
+      {
+        "pu": 89,
+        "do": 181,
+        "per_morning": 40.578,
+        "in_sept_top20": true,
+        "sept_per_morning": 39.714,
+        "median_miles": 3.101,
+        "median_minutes": 17.0,
+        "median_base_fare_usd": 19.41,
+        "shared_request_share": 0.006,
+        "from": "Flatbush/Ditmas Park",
+        "to": "Park Slope"
+      },
+      {
+        "pu": 39,
+        "do": 188,
+        "per_morning": 40.234,
+        "in_sept_top20": true,
+        "sept_per_morning": 39.857,
+        "median_miles": 3.28,
+        "median_minutes": 19.917,
+        "median_base_fare_usd": 20.66,
+        "shared_request_share": 0.061,
+        "from": "Canarsie",
+        "to": "Prospect-Lefferts Gardens"
+      },
+      {
+        "pu": 213,
+        "do": 126,
+        "per_morning": 39.562,
+        "in_sept_top20": true,
+        "sept_per_morning": 38.381,
+        "median_miles": 2.49,
+        "median_minutes": 12.817,
+        "median_base_fare_usd": 14.32,
+        "shared_request_share": 0.006,
+        "from": "Soundview/Castle Hill",
+        "to": "Hunts Point"
+      },
+      {
+        "pu": 263,
+        "do": 161,
+        "per_morning": 39.047,
+        "in_sept_top20": false,
+        "sept_per_morning": 33.476,
+        "median_miles": 2.511,
+        "median_minutes": 16.05,
+        "median_base_fare_usd": 21.29,
+        "shared_request_share": 0.008,
+        "from": "Yorkville West",
+        "to": "Midtown Center"
+      },
+      {
+        "pu": 218,
+        "do": 130,
+        "per_morning": 38.734,
+        "in_sept_top20": true,
+        "sept_per_morning": 45.857,
+        "median_miles": 3.011,
+        "median_minutes": 16.45,
+        "median_base_fare_usd": 19.26,
+        "shared_request_share": 0.021,
+        "from": "Springfield Gardens North",
+        "to": "Jamaica"
+      },
+      {
+        "pu": 121,
+        "do": 95,
+        "per_morning": 38.078,
+        "in_sept_top20": true,
+        "sept_per_morning": 41.571,
+        "median_miles": 2.63,
+        "median_minutes": 13.883,
+        "median_base_fare_usd": 16.18,
+        "shared_request_share": 0.018,
+        "from": "Hillcrest/Pomonok",
+        "to": "Forest Hills"
+      }
+    ]
+  }
+}

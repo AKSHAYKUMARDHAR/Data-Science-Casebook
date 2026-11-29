@@ -1,0 +1,39 @@
+{
+  "n": 14,
+  "slug": "mobility-demand",
+  "title": "Where and when will people need a ride, and which routes are steady enough to plan for?",
+  "subtitle": "Week-ahead demand forecasts and commuter routes from 83 million real New York ride-hail trips",
+  "brief": {
+    "company": "SWVL",
+    "title": "Mobility Patterns",
+    "level": "Intermediate"
+  },
+  "summary": "Forecast hourly ride-hail pickups a week ahead in 150 New York zones, then checked whether summer's busiest morning routes held up in September. LightGBM didn't beat a weighted four-week average, so that gate failed. 19 of the top 20 routes held up, so that gate passed, but they're small and only leads for research.",
+  "stats": [
+    {
+      "num": "14.4% vs 14.2%",
+      "label": "forecast error (WAPE) in September: LightGBM vs a weighted four-week average; gate failed",
+      "warn": true
+    },
+    {
+      "num": "19 / 20",
+      "label": "of summer's busiest morning routes were still in September's top 20 (bar: 14); gate passed"
+    },
+    {
+      "num": "38-87 trips",
+      "label": "per three-hour morning on the top 20 routes: leads for research, not proof a shuttle would work",
+      "warn": true
+    }
+  ],
+  "tags": [
+    "Demand forecasting",
+    "Time series",
+    "LightGBM",
+    "Route analysis",
+    "Pre-registration"
+  ],
+  "dataset": {
+    "name": "NYC TLC high-volume for-hire vehicle trips, June-September 2026 (83.2 million trips)",
+    "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+  }
+}
