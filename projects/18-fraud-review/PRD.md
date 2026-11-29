@@ -150,3 +150,15 @@ reason for it are added here before the scored run.
 
 The public data has no names, card numbers or account IDs. No transactions are published. Results are totals
 and averages, and scores for individual transactions stay on this computer.
+
+## Extra check added before any run (29 November 2026)
+
+Added after the code was written, but before it was run and before the dataset was downloaded. The text
+above is unchanged.
+
+- For the intervals, choosing the top 0.25% again in every resample would be slow, so the code uses a faster
+  calculation. **An extra check compares it with the direct method** on 200 small random examples with lots
+  of tied scores. Examples with no frauds are skipped. At least 100 must be compared, and the results must
+  match to within rounding (1e-12). Results are printed and saved like the others.
+- If a resample of the second day has no frauds, "fraud caught" can't be calculated, so that resample is left
+  out of the intervals. The results report how many were left out.
