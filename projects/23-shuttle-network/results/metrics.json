@@ -1,0 +1,526 @@
+{
+  "tests": {
+    "test_1": {
+      "gain": 0.030794973121150537,
+      "ci90": [
+        0.019944554125212777,
+        0.04197920916078086
+      ],
+      "passed": false
+    },
+    "network_used_for_tests_2_and_3": "greedy",
+    "test_2": {
+      "change": -0.02760346184107021,
+      "ci90": [
+        -0.04428953579858408,
+        -0.010392918961448016
+      ],
+      "passed": true
+    },
+    "test_3": {
+      "needed_conversion": 0.7387143550166497,
+      "passed": false
+    }
+  },
+  "test_mornings": 20,
+  "city_counted_trips_per_morning": {
+    "march_and_april": 55445.02272727273,
+    "may": 54808.0
+  },
+  "main": {
+    "networks": {
+      "direct": {
+        "lines": 24,
+        "zones": 34,
+        "average_zones_per_line": 2.0,
+        "vehicle_hours": 89.1625,
+        "planned_reach": 1140.0909090909095,
+        "may_reach": 1123.6,
+        "may_reach_per_vehicle_hour": 12.60171036029721,
+        "share_of_planned_city_trips": 0.020562547421053047,
+        "share_of_may_city_trips": 0.020500656838417747,
+        "needed_conversion": "not possible",
+        "test_2": {
+          "change": -0.014464556255482375,
+          "ci90": [
+            -0.033283231002312647,
+            0.00531676102384163
+          ],
+          "passed": true
+        },
+        "test_3": {
+          "needed_conversion": "not possible",
+          "passed": false
+        },
+        "how_full_by_conversion": {
+          "0": 0.0,
+          "0.01": 0.0038347100109261895,
+          "0.02": 0.007669420021852379,
+          "0.03": 0.011504130032778568,
+          "0.05": 0.01917355005463095,
+          "0.075": 0.028760325081946418,
+          "0.1": 0.0383471001092619,
+          "0.15": 0.057520650163892836,
+          "0.2": 0.0766942002185238,
+          "0.25": 0.09586775027315471,
+          "0.3": 0.11504130032778567,
+          "0.4": 0.1533884004370476,
+          "0.5": 0.19173550054630942,
+          "0.6": 0.23004093871765255,
+          "0.7": 0.26824411576864965,
+          "0.8": 0.30619226532615007,
+          "0.9": 0.3437153171376501,
+          "1": 0.3805507934282643
+        }
+      },
+      "greedy": {
+        "lines": 12,
+        "zones": 29,
+        "average_zones_per_line": 3.0833333333333335,
+        "vehicle_hours": 89.69,
+        "planned_reach": 1444.3181818181822,
+        "may_reach": 1404.45,
+        "may_reach_per_vehicle_hour": 15.658936336269374,
+        "share_of_planned_city_trips": 0.02604955523100074,
+        "share_of_may_city_trips": 0.02562490877244198,
+        "needed_conversion": 0.7387143550166497,
+        "test_2": {
+          "change": -0.02760346184107021,
+          "ci90": [
+            -0.04428953579858408,
+            -0.010392918961448016
+          ],
+          "passed": true
+        },
+        "test_3": {
+          "needed_conversion": 0.7387143550166497,
+          "passed": false
+        },
+        "how_full_by_conversion": {
+          "0": 0.0,
+          "0.01": 0.006839671464164547,
+          "0.02": 0.013679342928329095,
+          "0.03": 0.020519014392493644,
+          "0.05": 0.03419835732082274,
+          "0.075": 0.0512975359812341,
+          "0.1": 0.06839671464164548,
+          "0.15": 0.1025950719624682,
+          "0.2": 0.13679342928329097,
+          "0.25": 0.17099178660411368,
+          "0.3": 0.2051901439249364,
+          "0.4": 0.27358685856658194,
+          "0.5": 0.34194053724781903,
+          "0.6": 0.40966962297800813,
+          "0.7": 0.4753888855756998,
+          "0.8": 0.5373284619986674,
+          "0.9": 0.5939303629172725,
+          "1": 0.6450456699457775
+        }
+      },
+      "optimised": {
+        "lines": 10,
+        "zones": 28,
+        "average_zones_per_line": 3.6,
+        "vehicle_hours": 89.915,
+        "planned_reach": 1476.8409090909095,
+        "may_reach": 1447.7,
+        "may_reach_per_vehicle_hour": 16.100761830617806,
+        "share_of_planned_city_trips": 0.02663613136846041,
+        "share_of_may_city_trips": 0.026414027149321267,
+        "needed_conversion": 0.7056608075262547,
+        "test_2": {
+          "change": -0.01973192163863302,
+          "ci90": [
+            -0.03720333635985919,
+            -0.0020912266662564977
+          ],
+          "passed": true
+        },
+        "test_3": {
+          "needed_conversion": 0.7056608075262547,
+          "passed": false
+        },
+        "how_full_by_conversion": {
+          "0": 0.0,
+          "0.01": 0.007180371211532429,
+          "0.02": 0.014360742423064858,
+          "0.03": 0.02154111363459729,
+          "0.05": 0.03590185605766214,
+          "0.075": 0.05385278408649321,
+          "0.1": 0.07180371211532428,
+          "0.15": 0.10770556817298642,
+          "0.2": 0.14360742423064857,
+          "0.25": 0.17950928028831073,
+          "0.3": 0.21541113634597284,
+          "0.4": 0.28721484846129713,
+          "0.5": 0.3587584639933066,
+          "0.6": 0.42915052067291687,
+          "0.7": 0.49637283644643254,
+          "0.8": 0.5585581778702736,
+          "0.9": 0.614069183820136,
+          "1": 0.6635852909541179
+        }
+      }
+    },
+    "optimised_against_better_simple_network": {
+      "gain": 0.030794973121150537,
+      "ci90": [
+        0.019944554125212777,
+        0.04197920916078086
+      ],
+      "passed": false
+    }
+  },
+  "sharing_on_the_tested_networks_reachable_may_trips": {
+    "Uber": {
+      "trips": 19505,
+      "agreed_to_share_percent": 3.573,
+      "matched_percent": 2.43,
+      "matched_without_agreeing_percent": 0.0
+    },
+    "Lyft": {
+      "trips": 8584,
+      "agreed_to_share_percent": 0.012,
+      "matched_percent": 0.012,
+      "matched_without_agreeing_percent": 0.012
+    }
+  },
+  "other_settings_that_dont_affect_the_tests": {
+    "detour limit 1.25": {
+      "networks": {
+        "direct": {
+          "lines": 24,
+          "zones": 34,
+          "average_zones_per_line": 2.0,
+          "vehicle_hours": 89.1625,
+          "planned_reach": 1140.0909090909095,
+          "may_reach": 1123.6,
+          "may_reach_per_vehicle_hour": 12.60171036029721,
+          "share_of_planned_city_trips": 0.020562547421053047,
+          "share_of_may_city_trips": 0.020500656838417747,
+          "needed_conversion": "not possible",
+          "test_2": {
+            "change": -0.014464556255482375,
+            "ci90": [
+              -0.033283231002312647,
+              0.00531676102384163
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": "not possible",
+            "passed": false
+          }
+        },
+        "greedy": {
+          "lines": 19,
+          "zones": 33,
+          "average_zones_per_line": 2.3157894736842106,
+          "vehicle_hours": 89.54,
+          "planned_reach": 1215.7272727272727,
+          "may_reach": 1197.45,
+          "may_reach_per_vehicle_hour": 13.373352691534508,
+          "share_of_planned_city_trips": 0.02192671610411788,
+          "share_of_may_city_trips": 0.021848087870383885,
+          "needed_conversion": "not possible",
+          "test_2": {
+            "change": -0.015034023779256667,
+            "ci90": [
+              -0.03551764749869142,
+              0.005535967995214258
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": "not possible",
+            "passed": false
+          }
+        },
+        "optimised": {
+          "lines": 13,
+          "zones": 27,
+          "average_zones_per_line": 2.8461538461538463,
+          "vehicle_hours": 89.80250000000001,
+          "planned_reach": 1303.295454545455,
+          "may_reach": 1268.15,
+          "may_reach_per_vehicle_hour": 14.121544500431503,
+          "share_of_planned_city_trips": 0.023506085676187845,
+          "share_of_may_city_trips": 0.023138045540796966,
+          "needed_conversion": 0.917648265304412,
+          "test_2": {
+            "change": -0.026966605632575025,
+            "ci90": [
+              -0.04430726305693644,
+              -0.008509547475804638
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": 0.917648265304412,
+            "passed": false
+          }
+        }
+      },
+      "optimised_against_better_simple_network": {
+        "gain": 0.05904213119545698,
+        "ci90": [
+          0.047936819512580074,
+          0.06944679849340864
+        ],
+        "passed": true
+      }
+    },
+    "detour limit 2": {
+      "networks": {
+        "direct": {
+          "lines": 24,
+          "zones": 34,
+          "average_zones_per_line": 2.0,
+          "vehicle_hours": 89.1625,
+          "planned_reach": 1140.0909090909095,
+          "may_reach": 1123.6,
+          "may_reach_per_vehicle_hour": 12.60171036029721,
+          "share_of_planned_city_trips": 0.020562547421053047,
+          "share_of_may_city_trips": 0.020500656838417747,
+          "needed_conversion": "not possible",
+          "test_2": {
+            "change": -0.014464556255482375,
+            "ci90": [
+              -0.033283231002312647,
+              0.00531676102384163
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": "not possible",
+            "passed": false
+          }
+        },
+        "greedy": {
+          "lines": 9,
+          "zones": 30,
+          "average_zones_per_line": 3.888888888888889,
+          "vehicle_hours": 88.7475,
+          "planned_reach": 1678.7500000000002,
+          "may_reach": 1631.0,
+          "may_reach_per_vehicle_hour": 18.37798247837967,
+          "share_of_planned_city_trips": 0.03027774031688229,
+          "share_of_may_city_trips": 0.029758429426361116,
+          "needed_conversion": 0.5371326543877171,
+          "test_2": {
+            "change": -0.028443782576321852,
+            "ci90": [
+              -0.04378704393149679,
+              -0.01232911392405079
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": 0.5371326543877171,
+            "passed": false
+          }
+        },
+        "optimised": {
+          "lines": 8,
+          "zones": 30,
+          "average_zones_per_line": 4.375,
+          "vehicle_hours": 89.645,
+          "planned_reach": 1755.7954545454552,
+          "may_reach": 1688.6,
+          "may_reach_per_vehicle_hour": 18.836521836131407,
+          "share_of_planned_city_trips": 0.0316673232001725,
+          "share_of_may_city_trips": 0.030809370894759887,
+          "needed_conversion": 0.4984504276878603,
+          "test_2": {
+            "change": -0.03827066209306884,
+            "ci90": [
+              -0.056309494531098604,
+              -0.01930205164714286
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": 0.4984504276878603,
+            "passed": false
+          }
+        }
+      },
+      "optimised_against_better_simple_network": {
+        "gain": 0.03531575720416913,
+        "ci90": [
+          0.02756375149921748,
+          0.04297442981814968
+        ],
+        "passed": false
+      }
+    },
+    "45 vehicle-hours": {
+      "networks": {
+        "direct": {
+          "lines": 12,
+          "zones": 18,
+          "average_zones_per_line": 2.0,
+          "vehicle_hours": 44.915,
+          "planned_reach": 714.2727272727273,
+          "may_reach": 697.85,
+          "may_reach_per_vehicle_hour": 15.537125681843483,
+          "share_of_planned_city_trips": 0.012882540075529364,
+          "share_of_may_city_trips": 0.012732630272952855,
+          "needed_conversion": "not possible",
+          "test_2": {
+            "change": -0.022992236222476703,
+            "ci90": [
+              -0.041343069873997634,
+              -0.004581901489117968
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": "not possible",
+            "passed": false
+          }
+        },
+        "greedy": {
+          "lines": 8,
+          "zones": 18,
+          "average_zones_per_line": 2.625,
+          "vehicle_hours": 44.42,
+          "planned_reach": 802.272727272727,
+          "may_reach": 777.9,
+          "may_reach_per_vehicle_hour": 17.512381809995496,
+          "share_of_planned_city_trips": 0.014469697870249026,
+          "share_of_may_city_trips": 0.014193183476864692,
+          "needed_conversion": 0.7529908214431931,
+          "test_2": {
+            "change": -0.03037960339943313,
+            "ci90": [
+              -0.04920113314447572,
+              -0.010498583569404807
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": 0.7529908214431931,
+            "passed": false
+          }
+        },
+        "optimised": {
+          "lines": 8,
+          "zones": 18,
+          "average_zones_per_line": 2.625,
+          "vehicle_hours": 44.42,
+          "planned_reach": 802.272727272727,
+          "may_reach": 777.9,
+          "may_reach_per_vehicle_hour": 17.512381809995496,
+          "share_of_planned_city_trips": 0.014469697870249026,
+          "share_of_may_city_trips": 0.014193183476864692,
+          "needed_conversion": 0.7529908214431931,
+          "test_2": {
+            "change": -0.03037960339943313,
+            "ci90": [
+              -0.04920113314447572,
+              -0.010498583569404807
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": 0.7529908214431931,
+            "passed": false
+          }
+        }
+      },
+      "optimised_against_better_simple_network": {
+        "gain": 0.0,
+        "ci90": [
+          0.0,
+          0.0
+        ],
+        "passed": false
+      }
+    },
+    "180 vehicle-hours": {
+      "networks": {
+        "direct": {
+          "lines": 46,
+          "zones": 53,
+          "average_zones_per_line": 2.0,
+          "vehicle_hours": 179.51500000000001,
+          "planned_reach": 1863.068181818182,
+          "may_reach": 1822.25,
+          "may_reach_per_vehicle_hour": 10.150962315126868,
+          "share_of_planned_city_trips": 0.03360208166894233,
+          "share_of_may_city_trips": 0.03324788352065392,
+          "needed_conversion": "not possible",
+          "test_2": {
+            "change": -0.021909118633729907,
+            "ci90": [
+              -0.042339127782860704,
+              -0.0010282403171699606
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": "not possible",
+            "passed": false
+          }
+        },
+        "greedy": {
+          "lines": 23,
+          "zones": 49,
+          "average_zones_per_line": 3.217391304347826,
+          "vehicle_hours": 178.91,
+          "planned_reach": 2456.4772727272725,
+          "may_reach": 2387.4,
+          "may_reach_per_vehicle_hour": 13.344139511486222,
+          "share_of_planned_city_trips": 0.044304739215463636,
+          "share_of_may_city_trips": 0.04355933440373668,
+          "needed_conversion": 0.8667948430435848,
+          "test_2": {
+            "change": -0.028120460748484843,
+            "ci90": [
+              -0.04536161354489509,
+              -0.009697737891474231
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": 0.8667948430435848,
+            "passed": false
+          }
+        },
+        "optimised": {
+          "lines": 19,
+          "zones": 49,
+          "average_zones_per_line": 3.6842105263157894,
+          "vehicle_hours": 179.95499999999998,
+          "planned_reach": 2545.909090909091,
+          "may_reach": 2494.45,
+          "may_reach_per_vehicle_hour": 13.861520935789503,
+          "share_of_planned_city_trips": 0.04591772111686392,
+          "share_of_may_city_trips": 0.04551251642096044,
+          "needed_conversion": 0.8007739657343205,
+          "test_2": {
+            "change": -0.020212462060346437,
+            "ci90": [
+              -0.036029012676307884,
+              -0.003792983395822187
+            ],
+            "passed": true
+          },
+          "test_3": {
+            "needed_conversion": 0.8007739657343205,
+            "passed": false
+          }
+        }
+      },
+      "optimised_against_better_simple_network": {
+        "gain": 0.0448395744324368,
+        "ci90": [
+          0.037408217305439875,
+          0.05181067435698148
+        ],
+        "passed": false
+      }
+    }
+  }
+}

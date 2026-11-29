@@ -1,0 +1,39 @@
+{
+  "n": 23,
+  "slug": "shuttle-network",
+  "title": "Does an optimised shuttle network beat a simple one, and how many riders would need to switch?",
+  "subtitle": "Planning New York shuttle lines from two months of real ride-hail trips, then testing them on the next month",
+  "brief": {
+    "company": "SWVL",
+    "title": "Intra-City Routing Network",
+    "level": "Advanced"
+  },
+  "summary": "Two of three tests failed. The optimised network reached 3.1% more May trips than a simple greedy one, but it needed to reach at least 5% more. Greedy's plan held up the next month, but about 74% of its reachable trips would need to switch to fill half its seats, against a limit of 10%. Don't pilot it based on ride-hail trips alone.",
+  "stats": [
+    {
+      "num": "74%",
+      "label": "of greedy's reachable trips would need to switch to fill half its seats (limit: 10%)",
+      "warn": true
+    },
+    {
+      "num": "+3.1%",
+      "label": "May trips reached by the optimised network compared with greedy (it needed +5%)",
+      "warn": true
+    },
+    {
+      "num": "−2.8%",
+      "label": "greedy's reach in May compared with its plan (within the 10% limit)"
+    }
+  ],
+  "tags": [
+    "Network design",
+    "Optimisation",
+    "Mixed-integer programming",
+    "Out-of-time testing",
+    "Pre-registration"
+  ],
+  "dataset": {
+    "name": "NYC TLC high-volume for-hire vehicle trips, March–May 2026",
+    "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+  }
+}
