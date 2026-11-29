@@ -1,0 +1,175 @@
+{
+  "all_passed": true,
+  "failed": [],
+  "results": [
+    {
+      "check": "1. Examples worked out by hand",
+      "passed": true,
+      "detail": {
+        "correct": 45,
+        "of": 45,
+        "failed": []
+      }
+    },
+    {
+      "check": "2. Planted repeats",
+      "passed": true,
+      "detail": {
+        "auc": {
+          "random_frames": 1.0,
+          "separate_videos": 0.43128
+        }
+      }
+    },
+    {
+      "check": "3. Planted damage",
+      "passed": true,
+      "detail": {
+        "auc": {
+          "image": 1.0,
+          "measurements": 1.0
+        }
+      }
+    },
+    {
+      "check": "4. The archive's size and MD5 code",
+      "passed": true,
+      "detail": {
+        "bytes": 6842948428,
+        "md5": "1e25f38e293b9b08c0f66b26aaabe960"
+      }
+    },
+    {
+      "check": "4. The archive's file list",
+      "passed": true,
+      "detail": {
+        "photos_and_label_files": 2800,
+        "bytes": 1387850924,
+        "problems": []
+      }
+    },
+    {
+      "check": "4. The extracted files",
+      "passed": true,
+      "detail": {
+        "problems": []
+      }
+    },
+    {
+      "check": "5. research station: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 1168,
+        "videos": 20,
+        "outlines": 2726,
+        "left_out": 0,
+        "points_moved_to_the_edge": 0,
+        "unknown_grade_labels": [],
+        "views_by_grade": {
+          "1": 792,
+          "2": 605,
+          "3": 1329
+        },
+        "problems": []
+      }
+    },
+    {
+      "check": "5. grocery store: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 232,
+        "videos": 19,
+        "outlines": 974,
+        "left_out": 0,
+        "points_moved_to_the_edge": 4,
+        "unknown_grade_labels": [],
+        "views_by_grade": {
+          "1": 242,
+          "2": 467,
+          "3": 265
+        },
+        "problems": []
+      }
+    },
+    {
+      "check": "5. No exact copies between videos or groups",
+      "passed": true,
+      "detail": {
+        "copied_photos": 0
+      }
+    },
+    {
+      "check": "5. Number of outlines (information only)",
+      "passed": true,
+      "information_only": true,
+      "detail": {
+        "outlines": 3700,
+        "dataset_says": 3700
+      }
+    },
+    {
+      "check": "8. Enough data: research station",
+      "passed": true,
+      "detail": {
+        "good_views": 792,
+        "defective_views": 1934,
+        "videos_with_good_views": 20,
+        "videos_with_defective_views": 20
+      }
+    },
+    {
+      "check": "8. Enough data: grocery store",
+      "passed": true,
+      "detail": {
+        "good_views": 242,
+        "defective_views": 732,
+        "videos_with_good_views": 19,
+        "videos_with_defective_views": 19
+      }
+    },
+    {
+      "check": "6. Shuffled labels",
+      "passed": true,
+      "detail": {
+        "auc": {
+          "measurements": 0.5052618614373907,
+          "image": 0.4963598250596008
+        }
+      }
+    },
+    {
+      "check": "7. Settings for the measurements method",
+      "passed": true,
+      "detail": {
+        "best": 100,
+        "research_station_auc": {
+          "12": 0.8839,
+          "25": 0.894,
+          "50": 0.901,
+          "100": 0.9023,
+          "200": 0.8987,
+          "400": 0.8961,
+          "800": 0.8967
+        }
+      }
+    },
+    {
+      "check": "7. Settings for the image method",
+      "passed": true,
+      "detail": {
+        "best": 0.001,
+        "research_station_auc": {
+          "1e-06": 0.8553,
+          "1e-05": 0.8641,
+          "0.0001": 0.8858,
+          "0.001": 0.9005,
+          "0.01": 0.9001,
+          "0.1": 0.8876,
+          "1": 0.8643,
+          "10": 0.848,
+          "100": 0.8367
+        }
+      }
+    }
+  ]
+}
