@@ -1,0 +1,184 @@
+{
+  "all_passed": true,
+  "failed": [],
+  "results": [
+    {
+      "check": "1. Examples worked out by hand",
+      "passed": true,
+      "detail": {
+        "correct": 35,
+        "of": 35,
+        "failed": []
+      }
+    },
+    {
+      "check": "2. Fast code against simple code",
+      "passed": true,
+      "detail": {
+        "lines": 416,
+        "lines_breaking_rules": 0,
+        "scores_that_differ": 0,
+        "growth_steps": 639,
+        "steps_that_differ": 0
+      }
+    },
+    {
+      "check": "3. The optimiser against every option",
+      "passed": true,
+      "detail": {
+        "problems": 50,
+        "optimiser_differs_from_best": 0,
+        "greedy_below_best": 14,
+        "greedy_above_best": 0,
+        "trap": {
+          "greedy": 2.0,
+          "optimiser": 10.0
+        }
+      }
+    },
+    {
+      "check": "4. A planted route",
+      "passed": true,
+      "detail": {
+        "share_of_trips_on_the_route": 0.9550019891393502,
+        "route_is_a_possible_line": true
+      }
+    },
+    {
+      "check": "5. 2026-03: file and columns",
+      "passed": true,
+      "detail": {
+        "bytes": 532615621,
+        "same_size_as_header": true,
+        "sha256": "0f63d67cb9253b5a818cc4a1b2ddaf3a79955a6bf31c7577c53ff97fa040a262",
+        "missing_columns": []
+      }
+    },
+    {
+      "check": "5. 2026-03: only known zones",
+      "passed": true,
+      "detail": {
+        "rows_in_file": 22058358,
+        "zones_in_list": 265,
+        "unknown_zones": []
+      }
+    },
+    {
+      "check": "5. 2026-03: flags",
+      "passed": true,
+      "detail": {
+        "shared_request_flag": {
+          "blank_or_missing_percent": 0.0,
+          "unexpected_values": []
+        },
+        "shared_match_flag": {
+          "blank_or_missing_percent": 0.0,
+          "unexpected_values": []
+        },
+        "access_a_ride_flag": {
+          "blank_or_missing_percent": 0.0,
+          "unexpected_values": []
+        }
+      }
+    },
+    {
+      "check": "5. 2026-03: mornings with at least 1,000 counted trips",
+      "passed": true,
+      "detail": {
+        "expected": 22,
+        "with_enough_trips": 22,
+        "average_counted_trips": 56758.5
+      }
+    },
+    {
+      "check": "5. 2026-03: how fields are recorded (information only)",
+      "passed": true,
+      "information_only": true,
+      "detail": {
+        "trip_time_within_a_minute_of_pickup_to_dropoff_percent": 100.0,
+        "by_company": {
+          "Uber": {
+            "trips": 891995,
+            "agreed_to_share_percent": 3.126,
+            "matched_percent": 1.702,
+            "matched_without_agreeing_percent": 0.0
+          },
+          "Lyft": {
+            "trips": 356692,
+            "agreed_to_share_percent": 0.037,
+            "matched_percent": 0.07,
+            "matched_without_agreeing_percent": 0.063
+          }
+        }
+      }
+    },
+    {
+      "check": "5. 2026-04: file and columns",
+      "passed": true,
+      "detail": {
+        "bytes": 509865567,
+        "same_size_as_header": true,
+        "sha256": "15525aea9f82d55b885c6053414054e63f4c9abb3cdc44d78120a77d3aecc92b",
+        "missing_columns": []
+      }
+    },
+    {
+      "check": "5. 2026-04: only known zones",
+      "passed": true,
+      "detail": {
+        "rows_in_file": 20995953,
+        "zones_in_list": 265,
+        "unknown_zones": []
+      }
+    },
+    {
+      "check": "5. 2026-04: flags",
+      "passed": true,
+      "detail": {
+        "shared_request_flag": {
+          "blank_or_missing_percent": 0.0,
+          "unexpected_values": []
+        },
+        "shared_match_flag": {
+          "blank_or_missing_percent": 0.0,
+          "unexpected_values": []
+        },
+        "access_a_ride_flag": {
+          "blank_or_missing_percent": 0.0,
+          "unexpected_values": []
+        }
+      }
+    },
+    {
+      "check": "5. 2026-04: mornings with at least 1,000 counted trips",
+      "passed": true,
+      "detail": {
+        "expected": 22,
+        "with_enough_trips": 22,
+        "average_counted_trips": 54131.5
+      }
+    },
+    {
+      "check": "5. 2026-04: how fields are recorded (information only)",
+      "passed": true,
+      "information_only": true,
+      "detail": {
+        "trip_time_within_a_minute_of_pickup_to_dropoff_percent": 100.0,
+        "by_company": {
+          "Uber": {
+            "trips": 863701,
+            "agreed_to_share_percent": 3.865,
+            "matched_percent": 2.457,
+            "matched_without_agreeing_percent": 0.0
+          },
+          "Lyft": {
+            "trips": 327193,
+            "agreed_to_share_percent": 0.049,
+            "matched_percent": 0.032,
+            "matched_without_agreeing_percent": 0.029
+          }
+        }
+      }
+    }
+  ]
+}
