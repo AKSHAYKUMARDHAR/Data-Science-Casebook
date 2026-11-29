@@ -206,3 +206,6 @@ Added after the full analysis. The text above is unchanged, and so are the three
   which labels appear together in near-copy groups. This didn't affect the three answers. All 55 groups with
   more than one label mix spam and smishing (174 messages). The labels may be inconsistent, or the grouping
   may be too broad. No messages were read to find out.
+- **One line in `results/metrics.json` repeats the original assumption.** `not_a_scam_detector` says that
+  "Mendeley's labels depend on each message's source". `run.py` wrote that line, and it was set before the
+  results. Neither file was changed afterwards, so read that line together with this note.
