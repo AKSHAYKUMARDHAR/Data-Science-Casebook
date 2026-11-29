@@ -1,0 +1,245 @@
+{
+  "failures": [],
+  "examples": [
+    {
+      "example": "simplified text",
+      "result": "call 0 0 now link email",
+      "expected": "call 0 0 now link email",
+      "matches": true
+    },
+    {
+      "example": "links without www are found too",
+      "result": "see link today",
+      "expected": "see link today",
+      "matches": true
+    },
+    {
+      "example": "accented letters are kept",
+      "result": "ol\u00e1 voc\u00ea",
+      "expected": "ol\u00e1 voc\u00ea",
+      "matches": true
+    },
+    {
+      "example": "links between pairs carry over",
+      "result": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "matches": true
+    },
+    {
+      "example": "exact copies share a group, and blank texts don't",
+      "result": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "matches": true
+    },
+    {
+      "example": "formatting numbers for 'HI you, 50!'",
+      "result": [
+        2.4849,
+        1.3863,
+        0.6931,
+        0.6931,
+        0.1818,
+        0.1818,
+        0.1818,
+        0.4,
+        0.3333,
+        1.0,
+        1.0
+      ],
+      "expected": [
+        2.4849,
+        1.3863,
+        0.6931,
+        0.6931,
+        0.1818,
+        0.1818,
+        0.1818,
+        0.4,
+        0.3333,
+        1.0,
+        1.0
+      ],
+      "matches": true
+    },
+    {
+      "example": "formatting handles a blank message",
+      "result": 0.0,
+      "expected": 0.0,
+      "matches": true
+    },
+    {
+      "example": "number of formatting inputs",
+      "result": 19,
+      "expected": 19,
+      "matches": true
+    },
+    {
+      "example": "labels are trimmed and made lower case",
+      "result": "smishing",
+      "expected": "smishing",
+      "matches": true
+    },
+    {
+      "example": "UCI matches: spam, none, both, and a blank message that doesn't match",
+      "result": [
+        [
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          "spam",
+          "none",
+          "both",
+          "none"
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          "spam",
+          "none",
+          "both",
+          "none"
+        ]
+      ],
+      "matches": true
+    },
+    {
+      "example": "style share: AP 0.5 against 1.0, with chance at 0.25, gives one third",
+      "result": 0.333333,
+      "expected": 0.333333,
+      "matches": true
+    },
+    {
+      "example": "answer rule 1",
+      "result": [
+        "Near-copies raised the score",
+        "Unclear",
+        "Little effect",
+        "Unclear"
+      ],
+      "expected": [
+        "Near-copies raised the score",
+        "Unclear",
+        "Little effect",
+        "Unclear"
+      ],
+      "matches": true
+    },
+    {
+      "example": "answer rule 2",
+      "result": [
+        "Style alone gives at least half of the gain",
+        "Less than half",
+        "Unclear",
+        "Unclear"
+      ],
+      "expected": [
+        "Style alone gives at least half of the gain",
+        "Less than half",
+        "Unclear",
+        "Unclear"
+      ],
+      "matches": true
+    },
+    {
+      "example": "answer rule 3",
+      "result": [
+        "Label and source are strongly linked",
+        "Not shown by this check"
+      ],
+      "expected": [
+        "Label and source are strongly linked",
+        "Not shown by this check"
+      ],
+      "matches": true
+    }
+  ],
+  "planted_near_copies": {
+    "groups_found": 120,
+    "groups_expected": 120,
+    "chance_ap": 0.24166666666666667,
+    "random_split_ap": 1.0,
+    "copies_together_ap": 0.23197777768733882,
+    "as_expected": true
+  },
+  "planted_style": {
+    "chance_ap": 0.2833333333333333,
+    "formatting_model_ap": 1.0,
+    "words_model_ap": 0.3378803398819248,
+    "as_expected": true
+  },
+  "weighted_ap": {
+    "examples": 100,
+    "largest_difference": 0.0
+  },
+  "downloads": {
+    "mendeley": {
+      "size": 244698,
+      "sha256": "9bbf3188fdad81495d8e82825648b9b63b53fc86841a3d26c02629990b233cc3",
+      "matches_listing": true
+    },
+    "uci": {
+      "size": 203415,
+      "sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+      "same_size_as_25_november": true,
+      "note": "I didn't find a published code for this file, so the SHA-256 is recorded, not compared."
+    }
+  },
+  "data_matches_listings": {
+    "mendeley": {
+      "messages": 5971,
+      "text_encoding": "utf-8-sig",
+      "problems": []
+    },
+    "uci": {
+      "messages": 5574,
+      "text_encoding": "utf-8-sig",
+      "problems": []
+    }
+  },
+  "shuffled_labels_auc": 0.5129462440932339
+}
