@@ -206,15 +206,23 @@
       "matches": true
     },
     {
-      "example": "both models get eight different options",
-      "result": [
-        8,
-        8
-      ],
-      "expected": [
-        8,
-        8
-      ],
+      "example": "number of different options for each model",
+      "result": {
+        "B2": 8,
+        "B2+": 16,
+        "candidate": 8
+      },
+      "expected": {
+        "B2": 8,
+        "B2+": 16,
+        "candidate": 8
+      },
+      "matches": true
+    },
+    {
+      "example": "B2+ includes every B2 option",
+      "result": true,
+      "expected": true,
       "matches": true
     }
   ],
@@ -254,6 +262,88 @@
     "B1_average_precision_last_8_hours": 0.002479148470236842,
     "options": {
       "B2": [
+        {
+          "C": 0.01,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.663072694871088
+        },
+        {
+          "C": 0.01,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6171219508788017
+        },
+        {
+          "C": 0.1,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.5947258811764156
+        },
+        {
+          "C": 0.1,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6106781793533759
+        },
+        {
+          "C": 1.0,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.5772388376643631
+        },
+        {
+          "C": 1.0,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6122947923772488
+        },
+        {
+          "C": 10.0,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.5743705393424773
+        },
+        {
+          "C": 10.0,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6147587237576453
+        }
+      ],
+      "B2+": [
+        {
+          "C": 0.0001,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.739663911495803
+        },
+        {
+          "C": 0.0001,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.7187545762190037
+        },
+        {
+          "C": 0.0003,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.7457995418337655
+        },
+        {
+          "C": 0.0003,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6788503451741047
+        },
+        {
+          "C": 0.001,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.7361797695439416
+        },
+        {
+          "C": 0.001,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6382597407767668
+        },
+        {
+          "C": 0.003,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.693505327391435
+        },
+        {
+          "C": 0.003,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6221306704346571
+        },
         {
           "C": 0.01,
           "balanced": false,
@@ -351,12 +441,17 @@
         "C": 0.01,
         "balanced": false
       },
+      "B2+": {
+        "C": 0.0003,
+        "balanced": false
+      },
       "candidate": {
         "trees": 200,
         "leaves": 7,
         "min_rows_per_leaf": 100
       }
     },
+    "B2+_chose_its_lowest_C": false,
     "note": "Last 8 hours of the first day only, so this isn't a test result. The chosen options' results are also slightly optimistic, because they were picked using these same scores."
   }
 }
