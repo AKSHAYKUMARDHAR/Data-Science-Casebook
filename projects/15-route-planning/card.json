@@ -1,0 +1,39 @@
+{
+  "n": 15,
+  "slug": "route-planning",
+  "title": "Can a route plan be efficient and still match how experienced drivers work?",
+  "subtitle": "Testing a zone-by-zone route planner on 3,052 real Amazon delivery routes",
+  "brief": {
+    "company": "Ninjacart",
+    "title": "Route Optimization",
+    "level": "Intermediate"
+  },
+  "summary": "A planner that keeps each zone's stops together matched drivers' routes 16.5% more closely than the best of three simpler planners. But it failed two of three tests: planned travel time narrowly missed its limit, and it was late at 6.1% of stops with a delivery window, vs 1.6% for drivers. It isn't ready for a pilot.",
+  "stats": [
+    {
+      "num": "16.5%",
+      "label": "lower (better) score for matching drivers than the best of three simpler planners; test 1 passed"
+    },
+    {
+      "num": "6.1% vs 1.6%",
+      "label": "of stops with a delivery window reached late: the plan vs drivers' routes, both simulated; test 3 failed",
+      "warn": true
+    },
+    {
+      "num": "Failed 2 of 3",
+      "label": "planned time was 4.93% higher, but the top of its interval was 5.07% (limit 5%), so test 2 failed too",
+      "warn": true
+    }
+  ],
+  "tags": [
+    "Route optimisation",
+    "Local search",
+    "Operations research",
+    "Numba",
+    "Pre-registration"
+  ],
+  "dataset": {
+    "name": "2021 Amazon Last Mile Routing Research Challenge, evaluation set (3,052 routes, CC BY-NC 4.0)",
+    "url": "https://registry.opendata.aws/amazon-last-mile-challenges"
+  }
+}

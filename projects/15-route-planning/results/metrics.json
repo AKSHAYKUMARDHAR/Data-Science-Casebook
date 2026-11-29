@@ -1,0 +1,92 @@
+{
+  "routes_left_out": {},
+  "station_days": 1070,
+  "tests": {
+    "1_match": {
+      "best_of_A_B_C": "C",
+      "relative_improvement": 0.16540619485264274,
+      "ci90": [
+        0.15767244475683262,
+        0.17235619246203407
+      ],
+      "passed": true
+    },
+    "2_time_cost": {
+      "D_vs_B_planned_time": 0.049301115671881224,
+      "ci90": [
+        0.047848943095199624,
+        0.05073945978374854
+      ],
+      "passed": false
+    },
+    "3_delivery_windows": {
+      "D_minus_driver_late_share": 0.04450871129293927,
+      "ci90": [
+        0.04029410839182388,
+        0.04896362999179848
+      ],
+      "passed": false
+    },
+    "all_passed": false
+  },
+  "results": {
+    "routes": 3052,
+    "stops": 430179,
+    "stops_with_a_window": 28354,
+    "planners": {
+      "A": {
+        "planned_time_hours_per_route": 3.3422623689384006,
+        "late_stops": 1997,
+        "late_share_of_stops_with_a_window": 0.07043097975594273,
+        "waiting_minutes_per_route": 13.035286697247704,
+        "mean_score": 0.10513725928747902,
+        "median_score": 0.09140952017635876
+      },
+      "B": {
+        "planned_time_hours_per_route": 2.934691377238969,
+        "late_stops": 1851,
+        "late_share_of_stops_with_a_window": 0.0652817944558087,
+        "waiting_minutes_per_route": 13.347672018348625,
+        "mean_score": 0.08368642700371982,
+        "median_score": 0.0710364040708948
+      },
+      "C": {
+        "planned_time_hours_per_route": 3.429593408693753,
+        "late_stops": 1854,
+        "late_share_of_stops_with_a_window": 0.06538759963320871,
+        "waiting_minutes_per_route": 12.226604958497159,
+        "mean_score": 0.06664636125157447,
+        "median_score": 0.060437860094366164
+      },
+      "D": {
+        "planned_time_hours_per_route": 3.0793749362895,
+        "late_stops": 1728,
+        "late_share_of_stops_with_a_window": 0.060943782182408125,
+        "waiting_minutes_per_route": 12.702016710353865,
+        "mean_score": 0.055622640236176926,
+        "median_score": 0.04908282081998189
+      },
+      "driver": {
+        "planned_time_hours_per_route": 3.2692058213193538,
+        "late_stops": 466,
+        "late_share_of_stops_with_a_window": 0.01643507088946886,
+        "waiting_minutes_per_route": 3.604678899082569
+      }
+    },
+    "search": {
+      "B": {
+        "median_steps": 31.0,
+        "routes_at_step_limit": 0
+      },
+      "D": {
+        "median_steps": 28.0,
+        "routes_at_step_limit": 0
+      }
+    },
+    "D_keeps_every_zone_together_share": 1.0
+  },
+  "quality_ratings": {
+    "not given": 3052
+  },
+  "minutes_to_run": 1.4
+}
