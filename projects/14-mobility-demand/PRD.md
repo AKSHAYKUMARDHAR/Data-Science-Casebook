@@ -97,3 +97,11 @@ A passing route is a **lead to research**, not a route to launch.
 
 The public data has no rider or driver names. The published results contain only totals and route averages,
 not individual trips.
+
+## Clarification before any run (29 November 2026)
+
+Added before any analysis ran. The text above is unchanged.
+
+- Training starts on 29 June, but a full 28-day zone average ending 168 hours earlier isn't available until
+  23:00 on 5 July. Before then, the average uses the days available (at least 21). Every test hour has the
+  full 28 days.
