@@ -162,3 +162,42 @@ above is unchanged.
   match to within rounding (1e-12). Results are printed and saved like the others.
 - If a resample of the second day has no frauds, "fraud caught" can't be calculated, so that resample is left
   out of the intervals. The results report how many were left out.
+
+## Tougher comparison added after first-day results (29 November 2026)
+
+Added after the checks had run and the first-day results had been seen, but before the code for this change
+was written and before any method was scored on the second day. The text above is unchanged.
+
+**This change breaks a rule above.** The PRD said first-day results wouldn't be used to change the options or
+the plan. They led to this change. Akshay was told that and chose to make it.
+
+**What had been seen:** everything in `results/check_results.json` (commit `c71355b`). This includes all 16
+options' results on the first day's last 8 hours. For the second day, only the number of frauds (201) and
+figures worked out from row counts had been seen: 139,490 transactions, 349 checks, and at most 57.6% of those
+checks being fraud.
+
+**Why:** B2's best option was C = 0.01, the lowest value it could try. Without balanced class weights, its
+average precision kept improving as C got lower: 0.574 (C = 10), 0.577 (1), 0.595 (0.1) and 0.663 (0.01).
+An even lower value might do better. If so, the candidate's lead over B2 could look bigger than it really is.
+The range was too narrow, which was a mistake in the plan. Having eight options each didn't make it fair.
+
+**What's added: B2+.** It's the same logistic regression as B2, but with 16 options: B2's eight, plus C of
+0.0001, 0.0003, 0.001 and 0.003, each with and without balanced class weights. Its option is chosen in the same
+way, using the first day only, and it's trained again on the whole first day. Ties go to the lower C, then to
+the option without balanced weights. B2+ gets more options than the candidate, which helps B2+.
+
+**What stays the same:** the inputs, B1, B2, the candidate and its options, how transactions are chosen, and
+tests 1 and 2 with their pass marks. Test 1 still compares the candidate with the better of B1 and B2.
+
+**Extra rule for recommending a pilot:** tests 1 and 2 must pass. The candidate must **also** catch at least
+**5 percentage points** more fraud than B2+, and the 90% interval for that difference must be above zero. It
+uses the same bootstrap resamples. **This rule can't turn a fail into a pass. It can only make a pilot harder
+to recommend.** The results report tests 1 and 2, this extra rule and the pilot decision separately.
+
+**If B2+ chooses C = 0.0001,** again the lowest value it can try, the results will say that it may still be at
+a disadvantage, so the lead over it may not be reliable. **No more values will be added after that.**
+
+**Before the final test:** the updated checks are approved and run again. They now show results for all three
+models, and whether B2+ chose its lowest C. Two of their examples change: one confirms that B2+ includes every
+B2 option, and one confirms how many different options each model has. Then the final test is approved
+separately. The earlier check results stay in Git history (`c71355b`).
