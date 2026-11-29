@@ -1,0 +1,362 @@
+{
+  "failures": [],
+  "examples": [
+    {
+      "example": "number of checks: 1 in 400, rounded up",
+      "result": [
+        1,
+        1,
+        2,
+        357
+      ],
+      "expected": [
+        1,
+        1,
+        2,
+        357
+      ],
+      "matches": true
+    },
+    {
+      "example": "ties use the shared random order",
+      "result": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "matches": true
+    },
+    {
+      "example": "with 1 check, it finds 1 of 2 frauds and 10 of the 40 in fraud value",
+      "result": [
+        1,
+        1,
+        0.5,
+        1.0,
+        0.25
+      ],
+      "expected": [
+        1,
+        1,
+        0.5,
+        1.0,
+        0.25
+      ],
+      "matches": true
+    },
+    {
+      "example": "only an exact copy is removed, not a row with a different Time or Class",
+      "result": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "matches": true
+    },
+    {
+      "example": "time split",
+      "result": [
+        "early",
+        "early",
+        "late",
+        "late",
+        "second"
+      ],
+      "expected": [
+        "early",
+        "early",
+        "late",
+        "late",
+        "second"
+      ],
+      "matches": true
+    },
+    {
+      "example": "hourly blocks on the second day",
+      "result": [
+        0,
+        0,
+        1,
+        23
+      ],
+      "expected": [
+        0,
+        0,
+        1,
+        23
+      ],
+      "matches": true
+    },
+    {
+      "example": "inputs use log(1 + Amount)",
+      "result": [
+        0.0,
+        1.0
+      ],
+      "expected": [
+        0.0,
+        1.0
+      ],
+      "matches": true
+    },
+    {
+      "example": "the models see only V1 to V28 and log_amount",
+      "result": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20",
+        "V21",
+        "V22",
+        "V23",
+        "V24",
+        "V25",
+        "V26",
+        "V27",
+        "V28",
+        "log_amount"
+      ],
+      "expected": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20",
+        "V21",
+        "V22",
+        "V23",
+        "V24",
+        "V25",
+        "V26",
+        "V27",
+        "V28",
+        "log_amount"
+      ],
+      "matches": true
+    },
+    {
+      "example": "repeated inputs: V1 to V28 and Amount must all match; Time doesn't matter",
+      "result": [
+        true,
+        false,
+        false
+      ],
+      "expected": [
+        true,
+        false,
+        false
+      ],
+      "matches": true
+    },
+    {
+      "example": "both models get eight different options",
+      "result": [
+        8,
+        8
+      ],
+      "expected": [
+        8,
+        8
+      ],
+      "matches": true
+    }
+  ],
+  "fast_resampling": {
+    "comparisons": 200,
+    "largest_difference": 0.0
+  },
+  "download": {
+    "size": 150828752,
+    "expected_size": 150828752,
+    "md5": "6Q78uD1p+vmfyriwJVAk3g==",
+    "expected_md5": "6Q78uD1p+vmfyriwJVAk3g==",
+    "matches": true
+  },
+  "data_matches_listing": {
+    "rows": 284807,
+    "problems": []
+  },
+  "duplicate_rows_removed": 1081,
+  "second_day_frauds": {
+    "count": 201,
+    "needed": 100
+  },
+  "inputs_dont_change_with_time_or_class": true,
+  "first_day": {
+    "first_16_hours": {
+      "transactions": 78280,
+      "frauds": 191
+    },
+    "last_8_hours": {
+      "transactions": 65956,
+      "frauds": 81
+    }
+  },
+  "shuffled_labels_auc": 0.47318140942964426,
+  "first_day_results": {
+    "B1_average_precision_last_8_hours": 0.002479148470236842,
+    "options": {
+      "B2": [
+        {
+          "C": 0.01,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.663072694871088
+        },
+        {
+          "C": 0.01,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6171219508788017
+        },
+        {
+          "C": 0.1,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.5947258811764156
+        },
+        {
+          "C": 0.1,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6106781793533759
+        },
+        {
+          "C": 1.0,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.5772388376643631
+        },
+        {
+          "C": 1.0,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6122947923772488
+        },
+        {
+          "C": 10.0,
+          "balanced": false,
+          "average_precision_last_8_hours": 0.5743705393424773
+        },
+        {
+          "C": 10.0,
+          "balanced": true,
+          "average_precision_last_8_hours": 0.6147587237576453
+        }
+      ],
+      "candidate": [
+        {
+          "trees": 200,
+          "leaves": 7,
+          "min_rows_per_leaf": 20,
+          "average_precision_last_8_hours": 0.7972479898612769
+        },
+        {
+          "trees": 200,
+          "leaves": 7,
+          "min_rows_per_leaf": 100,
+          "average_precision_last_8_hours": 0.7990084948970556
+        },
+        {
+          "trees": 200,
+          "leaves": 31,
+          "min_rows_per_leaf": 20,
+          "average_precision_last_8_hours": 0.7984992830042025
+        },
+        {
+          "trees": 200,
+          "leaves": 31,
+          "min_rows_per_leaf": 100,
+          "average_precision_last_8_hours": 0.7935420776926508
+        },
+        {
+          "trees": 500,
+          "leaves": 7,
+          "min_rows_per_leaf": 20,
+          "average_precision_last_8_hours": 0.7942844114754822
+        },
+        {
+          "trees": 500,
+          "leaves": 7,
+          "min_rows_per_leaf": 100,
+          "average_precision_last_8_hours": 0.7951296994521001
+        },
+        {
+          "trees": 500,
+          "leaves": 31,
+          "min_rows_per_leaf": 20,
+          "average_precision_last_8_hours": 0.7939645892220836
+        },
+        {
+          "trees": 500,
+          "leaves": 31,
+          "min_rows_per_leaf": 100,
+          "average_precision_last_8_hours": 0.7886847422332011
+        }
+      ]
+    },
+    "chosen": {
+      "B2": {
+        "C": 0.01,
+        "balanced": false
+      },
+      "candidate": {
+        "trees": 200,
+        "leaves": 7,
+        "min_rows_per_leaf": 100
+      }
+    },
+    "note": "Last 8 hours of the first day only, so this isn't a test result. The chosen options' results are also slightly optimistic, because they were picked using these same scores."
+  }
+}
