@@ -25,6 +25,11 @@ better than simple rules, and are the busiest commuter routes steady enough to l
 from large app-based ride services, June–September 2026. I kept **83.2 million** trips, leaving out 4,655
 that fell outside the file's month or had no known pickup zone in the city.
 
+**Terms:** NYC Open Data's [FAQ](https://www.nyc.gov/opendata/get-started/FAQs) says, "There are no
+restrictions on the use of Open Data." **I haven't confirmed that this covers the monthly files on the
+commission's site, which I used.** No page I read names a licence. I don't share the trip files. This isn't
+legal advice.
+
 ## What I did
 
 - **Set the rules first.** I committed the [PRD](PRD.md) before any analysis code or trip counts, and the code
