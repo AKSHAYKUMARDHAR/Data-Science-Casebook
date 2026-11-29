@@ -261,3 +261,19 @@ the licence and say what was changed. The dataset and model weights won't be sha
 taken in homes, and I haven't seen them, so they may show personal items. Example photos are checked as
 described above before they're used, and nobody will try to identify a person or home. If a private detail is
 noticed in any other photo, it won't be described or published.
+
+## Clarifications before any code or data (30 November 2026)
+
+Added before any code existed and before any photos or label files were downloaded or opened. The text above
+is unchanged.
+
+- **The date:** I started this PRD on 29 November, but committed it just after midnight on 30 November.
+- **Check 6, ordering rule:** as written, this check can't fail. It accepts "the same order as the label file,
+  or another valid naming", but the rule always gives a valid naming. **Instead, at least 90% of training
+  photos must have exactly the same order as the label file.** It's 90%, not 100%, because the authors
+  probably ordered the points before the photos were resized, which may have changed which corner is closest.
+- **Boxes:** whenever this PRD mentions an item's box, it means the box around its labelled outline. The code
+  doesn't use the separate box in the label file, if there is one. After a random change to a training photo,
+  any part of the box outside the photo is cut off.
+- **Training labels:** key points in training photos, including the ones used by the simple methods, are put
+  in order using my version of the rule. Test labels keep the order in the label file.
