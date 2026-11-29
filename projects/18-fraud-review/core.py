@@ -14,6 +14,9 @@ COLUMNS = ["Time", *V, "Amount", "Class"]
 INPUTS = [*V, "log_amount"]  # the only columns the models see
 
 LOGISTIC_OPTIONS = [{"C": c, "balanced": b} for c in (0.01, 0.1, 1.0, 10.0) for b in (False, True)]
+# B2+ was added after the first-day results were seen. See "Tougher comparison" in PRD.md. No more values will be added.
+LOGISTIC_PLUS_OPTIONS = [{"C": c, "balanced": b} for c in (0.0001, 0.0003, 0.001, 0.003) for b in (False, True)
+                         ] + LOGISTIC_OPTIONS
 LIGHTGBM_OPTIONS = [{"trees": t, "leaves": n, "min_rows_per_leaf": m}
                     for t in (200, 500) for n in (7, 31) for m in (20, 100)]
 
@@ -135,7 +138,8 @@ def make_lightgbm(o):
         subsample=0.8, subsample_freq=1, colsample_bytree=0.8, reg_lambda=5.0, random_state=SEED, n_jobs=1, verbose=-1)
 
 
-METHODS = {"B2": (make_logistic, LOGISTIC_OPTIONS), "candidate": (make_lightgbm, LIGHTGBM_OPTIONS)}
+METHODS = {"B2": (make_logistic, LOGISTIC_OPTIONS), "B2+": (make_logistic, LOGISTIC_PLUS_OPTIONS),
+           "candidate": (make_lightgbm, LIGHTGBM_OPTIONS)}
 
 
 def fraud_scores(model, x):

@@ -32,7 +32,9 @@ OUT = results_dir(project_dir(__file__))
 URL = "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv"
 SIZE, MD5 = 150_828_752, "6Q78uD1p+vmfyriwJVAk3g=="  # both published with TensorFlow's copy
 ROWS, FRAUDS, MIN_TEST_FRAUDS = 284_807, 492, 100
-NAMES = {"B1": "B1. Largest amounts first", "B2": "B2. Logistic regression", "candidate": "Candidate. LightGBM"}
+NAMES = {"B1": "B1. Largest amounts first", "B2": "B2. Logistic regression",
+         "B2+": "B2+. Logistic regression, more options", "candidate": "Candidate. LightGBM"}
+COLOURS = {"candidate": SERIES[0], "B1": SERIES[1], "B2": SERIES[2], "B2+": SERIES[3]}  # the same in both charts
 
 
 # ---------------- checks (nothing is hidden: failures are recorded, printed and saved) ----------------
@@ -65,8 +67,10 @@ def check_examples():
                          {**blank, "V1": 2.0, "Amount": 5.0}])
     case("repeated inputs: V1 to V28 and Amount must all match; Time doesn't matter",
          core.repeated_inputs(test, train).tolist(), [True, False, False])
-    case("both models get eight different options",
-         [len({json.dumps(o) for o in options}) for _, options in core.METHODS.values()], [8, 8])
+    case("number of different options for each model",
+         {m: len({json.dumps(o) for o in options}) for m, (_, options) in core.METHODS.items()},
+         {"B2": 8, "B2+": 16, "candidate": 8})
+    case("B2+ includes every B2 option", all(o in core.LOGISTIC_PLUS_OPTIONS for o in core.LOGISTIC_OPTIONS), True)
     return rows
 
 
@@ -178,6 +182,7 @@ def run_checks():
     rep["first_day_results"] = {
         "B1_average_precision_last_8_hours": float(average_precision_score(y[late], first.Amount.to_numpy()[late])),
         "options": tables, "chosen": chosen,
+        "B2+_chose_its_lowest_C": chosen["B2+"]["C"] == min(o["C"] for o in core.LOGISTIC_PLUS_OPTIONS),
         "note": "Last 8 hours of the first day only, so this isn't a test result. The chosen options' results are also "
                 "slightly optimistic, because they were picked using these same scores."}
     return rep, first, chosen
@@ -218,10 +223,19 @@ tests = {
                       "meets_bar": bool(main["candidate"]["fraud_caught"] >= 0.75 and low >= 0.70)}}
 outcome = "passed" if all(t["meets_bar"] for t in tests.values()) else "failed"
 
+# Added after the first-day results were seen (see PRD.md). This can't turn a fail into a pass.
+gap_plus = main["candidate"]["fraud_caught"] - main["B2+"]["fraud_caught"]
+gap_plus_ci = core.interval(samples["candidate"] - samples["B2+"])
+extra_rule = {"candidate_minus_B2+": float(gap_plus), "ci90": gap_plus_ci,
+              "meets_bar": bool(gap_plus >= 0.05 and gap_plus_ci[0] > 0),
+              "B2+_chose_its_lowest_C": checks["first_day_results"]["B2+_chose_its_lowest_C"]}
+recommend_pilot = bool(outcome == "passed" and extra_rule["meets_bar"])
+
 repeat = core.repeated_inputs(second, first)
 keep = ~repeat
 no_repeats = {k: core.results(y[keep], amount[keep], s[keep], tie[keep])["fraud_caught"] for k, s in scores.items()}
-res = {"outcome": outcome, "tests": tests, "options_chosen_on_first_day": chosen, "second_day_results": main,
+res = {"outcome_of_tests_1_and_2": outcome, "tests": tests, "extra_pilot_rule_vs_B2+": extra_rule,
+       "recommend_pilot": recommend_pilot, "options_chosen_on_first_day": chosen, "second_day_results": main,
        "hour_blocks": n_blocks, "resamples_without_fraud": int(np.isnan(samples["candidate"]).sum()),
        "without_repeated_inputs": {"transactions_removed": int(repeat.sum()), "frauds_removed": int(y[repeat].sum()),
                                    "fraud_caught": no_repeats}}
@@ -231,11 +245,11 @@ cache.mkdir(parents=True, exist_ok=True)
 pd.DataFrame({"y": y, **scores}).to_parquet(cache / "second_day_scores.parquet")
 
 plt = style()
-fig, ax = plt.subplots(figsize=(7, 3.1))
+fig, ax = plt.subplots(figsize=(7, 3.6))
 order = list(NAMES)
 vals = np.array([main[k]["fraud_caught"] for k in order]) * 100
 ci = np.array([main[k]["fraud_caught_ci90"] for k in order]) * 100
-ax.barh([NAMES[k] for k in order], vals, color=[SERIES[1], SERIES[1], SERIES[0]], height=0.55)
+ax.barh([NAMES[k] for k in order], vals, color=[COLOURS[k] for k in order], height=0.55)
 ax.hlines(range(len(order)), ci[:, 0], ci[:, 1], color=INK_2, lw=1.5)
 for i, v in enumerate(vals):
     ax.text(max(v, ci[i, 1]) + 1, i, f"{v:.1f}%", va="center", fontsize=9, color=INK_2)
@@ -250,9 +264,9 @@ fig.savefig(OUT / "figures" / "fraud_caught.png")
 fig, ax = plt.subplots(figsize=(6.6, 4))
 limit = int(len(y) * 0.01)
 share = np.arange(1, limit + 1) / len(y) * 100
-for i, k in enumerate(order):
+for k in order:
     found = np.cumsum(y[core.ranking(scores[k], tie)])[:limit] / y.sum() * 100
-    ax.plot(share, found, color=SERIES[i], label=NAMES[k])
+    ax.plot(share, found, color=COLOURS[k], label=NAMES[k])
 ax.axvline(0.25, color=INK_2, lw=1, ls="--", label="Planned number of checks (0.25%)")
 ax.set_xlim(0, 1)
 ax.set_ylim(0, 100)
