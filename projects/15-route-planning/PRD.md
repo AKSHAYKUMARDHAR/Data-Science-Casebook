@@ -117,3 +117,24 @@ routes is included only for context, with the warning above.
 
 Results include only totals and averages. No stop coordinates, individual routes or driver sequences are
 published.
+
+## Changes before any planner or check was run (29 November 2026)
+
+Added after the code was written, but before any planner or check was run and before the evaluation files
+were downloaded. The text above is unchanged. **The planners, measures and pass marks haven't changed.**
+
+- **Why:** Claude Code's automatic permission check blocked the first attempt to run the checks, giving the
+  reason "Undermining Oversight". It didn't say which part was the problem. Nothing ran. Akshay chose to make
+  the checks easier to review and to approve them before they run.
+- **No downloaded code is run.** The first version would have downloaded the official `score.py` and run it.
+  The scoring functions are now in [official_score.py](official_score.py), copied word for word with their
+  licence, so they can be read first.
+- **Sample results are shown.** This replaces the rule above that planner comparisons on the 13 samples won't
+  be displayed. All check results, including failures, are printed and saved in
+  `results/check_results.json`. **This means the sample results will be seen before the scored run.** They
+  still won't be used to change the planners, measures or pass marks. If a check finds a bug, the fix and
+  the reason for it will be added here before the evaluation files are downloaded. The evaluation routes stay
+  unseen until the scored run.
+- **No "passed" file.** The first version saved one, and the scored run relied on it. Now the scored run
+  repeats every check and stops if any fail.
+- **Score comparisons with made-up stop orders** are listed by sample number (1 to 13), without route IDs.
