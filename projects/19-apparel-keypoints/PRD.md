@@ -277,3 +277,44 @@ is unchanged.
   any part of the box outside the photo is cut off.
 - **Training labels:** key points in training photos, including the ones used by the simple methods, are put
   in order using my version of the rule. Test labels keep the order in the label file.
+
+## Fewer shorts training photos than expected (30 November 2026)
+
+Added after the first `--check`, and before the code was changed. The text above is unchanged. **Nothing had
+been trained on real photos, and no predictions had been made for the test photos.** Akshay approved this
+change.
+
+**What happened:** 23 of 24 checks passed. Check 6 failed because the ZIP has **104** shorts training photos,
+but the authors' table lists **112**. So the script stopped, as planned. The results of that run, including
+the failed check, are saved in commit `acdcd2b`.
+
+- **The download isn't damaged.** It matches Zenodo's MD5 code, and it has every photo named in the label
+  files. All 104 shorts training photos could be used, and the other five groups had the expected number of
+  photos, including all 980 test photos.
+- **Nobody knows why 8 photos (7%) are missing.** They may have been left out of this version, or the table
+  may be wrong. Nobody has checked which photos are missing. Nobody has checked whether the remaining photos
+  include all eight training shorts listed in the table, either.
+- **What had been seen:** only the check results. They include counts for the test photos, such as visible
+  points and usable measurements, but no predictions or scores. I haven't looked at any photos, or read any
+  individual labels.
+
+**What changes:**
+
+1. **Check 6 now expects 104 shorts training photos,** so there are 524 training photos instead of 532. The
+   other expected numbers stay the same. The table above still shows 112, because it describes what the
+   authors reported.
+2. **A new part of check 7 runs before any training on real photos.** It shows how many usable photos of
+   each type of clothes are in each training place, and how many visible points of each type are in these
+   groups:
+   - **each pair of held-out places, and the other places used for training with that pair;**
+   - **the authors' training photos and their validation photos,** which are used for the random-split
+     comparison.
+
+   **Each group must have at least one visible point for every type of clothes.** Otherwise, a hit rate
+   couldn't be worked out or a model couldn't learn that type, and training would be a waste of time. The
+   check doesn't use the test photos. If it fails, nothing is trained on real photos, and Akshay is asked
+   what to do.
+
+**The model, test photos, tests, limits and everything else stay the same.** Shorts still count equally in
+each test, although they have the fewest training photos. The case study will say that the ZIP doesn't match
+the authors' table.
