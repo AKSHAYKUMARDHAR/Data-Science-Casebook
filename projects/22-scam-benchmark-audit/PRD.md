@@ -184,3 +184,25 @@ words from the model, or examples from either dataset are published.** Results a
 datasets and all results for individual messages stay on this computer, and the datasets aren't
 redistributed. Both are credited. **Some content in Mendeley may belong to someone else, and using it could
 need separate permission.** This isn't legal advice, so check the licences again before publishing.
+
+## What the results showed about this plan (29 November 2026)
+
+Added after the full analysis. The text above is unchanged, and so are the three answers. Nothing was rerun.
+
+- **This PRD relied too much on one sentence in the listing.** It said that each message's label depends on
+  its source, based on "Label the data based on the source of extraction." **The overlap suggests that this
+  isn't the whole explanation.** 486 of Mendeley's 638 smishing messages, and 424 of its 489 spam messages,
+  have a copy or near-copy in UCI, always among messages that UCI labels "spam". UCI's file doesn't say where
+  each message came from. So for these messages, the listing doesn't explain why some are smishing and
+  others are spam. The two papers it mentions might explain it, but they weren't read for this project. **A
+  match also doesn't show which dataset a message came from first.**
+- **The main conclusion still holds, but for a wider reason.** The labels may depend on the source, as the
+  listing says, and how smishing and spam were separated isn't clear. Nobody checked the labels for this
+  project. So these results still can't show that a model detects scams.
+- **Question 3's rule wasn't a good test of how much the datasets share.** It looked for a 50-point gap
+  between labels. The gap was 19.4 points, so the answer is "Not shown by this check". But 5,540 of Mendeley's
+  5,971 messages (92.8%) have a copy or near-copy in UCI. The results report both.
+- **Extra check after the results:** the saved results for each message, without any text, were used to count
+  which labels appear together in near-copy groups. This didn't affect the three answers. All 55 groups with
+  more than one label mix spam and smishing (174 messages). The labels may be inconsistent, or the grouping
+  may be too broad. No messages were read to find out.

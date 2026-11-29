@@ -1,0 +1,107 @@
+{
+  "not_a_scam_detector": "Mendeley's labels depend on each message's source, so no result here shows that a model detects scams.",
+  "main_task_smishing_vs_everything_else": {
+    "messages": 5971,
+    "smishing": 638,
+    "chance_ap": 0.10684977390721823,
+    "average_precision": {
+      "words_random": 0.9314892082481963,
+      "words_together": 0.8954751738257627,
+      "formatting_together": 0.7789791185831658
+    },
+    "f1_at_0.5": {
+      "words_random": 0.824166423447252,
+      "words_together": 0.8077465299109555,
+      "formatting_together": 0.7614225053510476
+    },
+    "question_1": {
+      "difference_random_minus_together": 0.03601403442243356,
+      "ci90": [
+        0.020959124115923645,
+        0.05492624720940654
+      ],
+      "answer": "Near-copies raised the score"
+    },
+    "question_2": {
+      "words_ap_above_chance": 0.7886253999185444,
+      "share_of_gain_from_style": 0.8522796054316415,
+      "ci90": [
+        0.8032470781668446,
+        0.8921594839367774
+      ],
+      "answer": "Style alone gives at least half of the gain"
+    }
+  },
+  "near_copies": {
+    "messages": 5971,
+    "blank_after_simplifying": 2,
+    "messages_with_an_exact_copy": 444,
+    "extra_exact_copies": 266,
+    "groups": 5198,
+    "groups_with_more_than_one_message": 386,
+    "messages_in_those_groups": 1159,
+    "largest_group": 20,
+    "groups_with_more_than_one_label": 55
+  },
+  "other_similarity_cutoffs": {
+    "0.70": {
+      "groups": 4961,
+      "difference": 0.054675369270616114
+    },
+    "0.90": {
+      "groups": 5437,
+      "difference": 0.021644367548760313
+    }
+  },
+  "smishing_vs_spam_descriptive": {
+    "messages": 1127,
+    "smishing": 638,
+    "chance_ap": 0.5661047027506655,
+    "average_precision": {
+      "words_random": 0.9494588398146384,
+      "words_together": 0.9356729650510853,
+      "formatting_together": 0.7779037136158189
+    },
+    "f1_at_0.5": {
+      "words_random": 0.8733785823848074,
+      "words_together": 0.8348644324200869,
+      "formatting_together": 0.7121970277971436
+    }
+  },
+  "question_3": {
+    "overlap_with_uci": {
+      "ham": {
+        "messages": 4844,
+        "exact_copy_percent": 90.37985136251032,
+        "any_copy_percent": 95.58216350123865,
+        "uci_labels_of_matches": {
+          "ham": 4630,
+          "spam": 0,
+          "both": 0
+        }
+      },
+      "spam": {
+        "messages": 489,
+        "exact_copy_percent": 71.57464212678937,
+        "any_copy_percent": 86.70756646216769,
+        "uci_labels_of_matches": {
+          "ham": 0,
+          "spam": 424,
+          "both": 0
+        }
+      },
+      "smishing": {
+        "messages": 638,
+        "exact_copy_percent": 61.59874608150471,
+        "any_copy_percent": 76.17554858934169,
+        "uci_labels_of_matches": {
+          "ham": 0,
+          "spam": 486,
+          "both": 0
+        }
+      }
+    },
+    "ham_minus_smishing_points": 19.406614911896966,
+    "answer": "Not shown by this check"
+  }
+}

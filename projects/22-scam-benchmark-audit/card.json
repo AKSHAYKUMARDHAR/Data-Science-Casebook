@@ -1,0 +1,38 @@
+{
+  "n": 22,
+  "slug": "scam-benchmark-audit",
+  "title": "Can we trust scores from public scam-message datasets?",
+  "subtitle": "Checking what a high score really means, using 5,971 labelled text messages",
+  "brief": {
+    "company": "CloudSEK",
+    "title": "Text Analysis for Fraud Detection",
+    "level": "Advanced"
+  },
+  "summary": "A check of the data, not a scam detector. A words model scored 0.931 average precision, or 0.895 when near-copies were kept together. Formatting alone gave 85% of the gain above chance, and 92.8% of the messages have a copy or near-copy in another well-known dataset. A high score here isn't good evidence that a model detects scams.",
+  "stats": [
+    {
+      "num": "0.931 → 0.895",
+      "label": "average precision for the words model when near-copies are kept together (0.036 lower)"
+    },
+    {
+      "num": "85%",
+      "label": "of the words model's gain above chance came from a model that saw only formatting, not words"
+    },
+    {
+      "num": "92.8%",
+      "label": "of messages have a copy or near-copy in UCI's dataset, so training on one and testing on the other isn't fair",
+      "warn": true
+    }
+  ],
+  "tags": [
+    "NLP",
+    "Dataset audit",
+    "Data leakage",
+    "Near-duplicate detection",
+    "Pre-registration"
+  ],
+  "dataset": {
+    "name": "SMS Phishing Dataset (Mishra and Soni, Mendeley Data) and UCI SMS Spam Collection",
+    "url": "https://data.mendeley.com/datasets/f45bkkt8pr/1"
+  }
+}
