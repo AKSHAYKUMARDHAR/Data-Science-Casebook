@@ -145,7 +145,31 @@ def rule_examples():
     simple = dict.fromkeys(range(8), 0.5)
     seven = {p: 0.6 if p < 7 else 0.4 for p in range(8)}
     six, five = ({p: 0.7 if p < n else 0.5 for p in range(8)} for n in (6, 5))
+
+    def photo(kind, place, split, visible=True):
+        return {**make_item(kind, SHAPES[kind], visible=[visible] * len(SHAPES[kind]), place=place), "split": split}
+
+    # Two of each type in each place: one from the authors' training photos, and one from their validation photos.
+    full = [photo(kind, place, split) for kind in core.KINDS for place in range(1, 7) for split in ("train", "val")]
+    full_counts, full_ok = core.training_groups(full)
+
+    def groups_ok(keep):
+        return core.training_groups([i for i in full if keep(i)])[1]
+
+    hidden_shorts = [photo(i["kind"], i["place"], i["split"], i["kind"] != "shorts" or i["place"] not in (1, 4)) for i in full]
     return {
+        "all six place groups and both of the authors' groups are checked":
+            full_ok and len(full_counts) == 8 and full_counts["places 1 and 4 held out"] == {"towel": 16, "shorts": 28, "tshirt": 48}
+            and full_counts["authors' validation photos"] == {"towel": 24, "shorts": 42, "tshirt": 72},
+        "a type can be missing from one place, but not from both held-out places":
+            groups_ok(lambda i: i["kind"] != "shorts" or i["place"] != 1)
+            and not groups_ok(lambda i: i["kind"] != "shorts" or i["place"] not in (1, 4)),
+        "a type can't be missing from all the other places": not groups_ok(lambda i: i["kind"] != "shorts" or i["place"] in (1, 4)),
+        "a type can't be missing from the authors' training or validation photos":
+            not groups_ok(lambda i: i["kind"] != "shorts" or i["split"] != "val")
+            and not groups_ok(lambda i: i["kind"] != "shorts" or i["split"] != "train"),
+        "hidden points don't count, and there must be six places":
+            not core.training_groups(hidden_shorts)[1] and not groups_ok(lambda i: i["place"] != 6),
         "ties between numbers of epochs keep the smaller one": core.best_epochs({10: 0.5, 20: 0.7, 40: 0.7}) == 20,
         "10 and 120 epochs are at the ends of the range":
             core.inside_range(20) and core.inside_range(80) and not core.inside_range(10) and not core.inside_range(120),

@@ -138,6 +138,12 @@ def check_photos():
         usable = sum(len(core.score_photo(i, i["points"])["errors"]) for i in group)  # compares labels with themselves
         report(f"7. {kind} {part}: visible points and measurements",
                visible >= core.MIN_VISIBLE and usable >= core.MIN_MEASUREMENTS, {"visible_points": visible, "usable_measurements": usable})
+
+    photos_in_place = {kind: {str(p): sum(i["kind"] == kind and i["place"] == p for i in items["train"])
+                              for p in sorted(places["train"])} for kind in core.KINDS}
+    visible_points, ok = core.training_groups(items["train"])
+    report("7. Every training and held-out group has all three types of clothes", ok,
+           {"training_photos_in_each_place": photos_in_place, "visible_points": visible_points})
     stop_if_any_failed()
     return items["train"], items["test"]
 

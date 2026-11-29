@@ -239,6 +239,21 @@ def place_folds(places):
     return [(p[i], p[i + 3]) for i in range(3)]
 
 
+def training_groups(train):
+    """Visible points of each type in every group that's trained on or scored before the test. Also whether each
+    group has at least one of every type."""
+    groups = {}
+    if len({i["place"] for i in train}) == 6:
+        for held in place_folds([i["place"] for i in train]):
+            groups[f"places {held[0]} and {held[1]} held out"] = [i for i in train if i["place"] in held]
+            groups[f"other places when {held[0]} and {held[1]} are held out"] = [i for i in train if i["place"] not in held]
+    groups["authors' training photos"] = [i for i in train if i["split"] == "train"]
+    groups["authors' validation photos"] = [i for i in train if i["split"] == "val"]
+    counts = {name: {k: sum(int(i["visible"].sum()) for i in items if i["kind"] == k) for k in KINDS}
+              for name, items in groups.items()}
+    return counts, bool(len(groups) == 8 and all(min(c.values()) > 0 for c in counts.values()))
+
+
 def best_epochs(rates):
     """The highest hit rate. rates is in order from the fewest epochs, so ties keep the smaller number."""
     best = None

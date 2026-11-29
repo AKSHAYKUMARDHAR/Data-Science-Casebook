@@ -27,7 +27,8 @@ MAX_BYTES, MAX_INNER, MAX_LABELS = 2_000_000_000, 1_000_000_000, 100_000_000
 LABEL_NAME = re.compile(r"(?:^|/)(towels|shorts|tshirts)-(train|val|test)\.json$")
 KIND = {"towels": "towel", "shorts": "shorts", "tshirts": "tshirt"}
 PLACE = re.compile(r"(?:^|/)location_(\d+)/")
-EXPECTED = {("towel", "train"): 210, ("shorts", "train"): 112, ("tshirt", "train"): 210,
+# The authors' table lists 112 shorts training photos, but the ZIP has 104 (see the PRD note of 30 November 2026).
+EXPECTED = {("towel", "train"): 210, ("shorts", "train"): 104, ("tshirt", "train"): 210,
             ("towel", "test"): 400, ("shorts", "test"): 180, ("tshirt", "test"): 400}
 PLACES = {"train": 6, "test": 8}
 RESERVED = {"con", "prn", "aux", "nul", *(f"{d}{n}" for d in ("com", "lpt") for n in range(1, 10))}
