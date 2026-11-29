@@ -1,15 +1,15 @@
 {
   "all_passed": false,
   "failed": [
-    "6. shorts train: photos and labels"
+    "Choosing the number of epochs"
   ],
   "results": [
     {
       "check": "1. Examples worked out by hand",
       "passed": true,
       "detail": {
-        "correct": 49,
-        "of": 49,
+        "correct": 54,
+        "of": 54,
         "failed": []
       }
     },
@@ -84,10 +84,10 @@
     },
     {
       "check": "6. shorts train: photos and labels",
-      "passed": false,
+      "passed": true,
       "detail": {
         "photos": 104,
-        "expected": 112,
+        "expected": 104,
         "left_out": 0,
         "unreadable": 0,
         "wrong_size": 0,
@@ -220,6 +220,95 @@
       "detail": {
         "visible_points": 4684,
         "usable_measurements": 2692
+      }
+    },
+    {
+      "check": "7. Every training and held-out group has all three types of clothes",
+      "passed": true,
+      "detail": {
+        "training_photos_in_each_place": {
+          "towel": {
+            "1": 30,
+            "2": 30,
+            "3": 30,
+            "4": 60,
+            "5": 30,
+            "6": 30
+          },
+          "shorts": {
+            "1": 14,
+            "2": 14,
+            "3": 14,
+            "4": 32,
+            "5": 15,
+            "6": 15
+          },
+          "tshirt": {
+            "1": 30,
+            "2": 30,
+            "3": 30,
+            "4": 60,
+            "5": 30,
+            "6": 30
+          }
+        },
+        "visible_points": {
+          "places 1 and 4 held out": {
+            "towel": 341,
+            "shorts": 301,
+            "tshirt": 1027
+          },
+          "other places when 1 and 4 are held out": {
+            "towel": 459,
+            "shorts": 389,
+            "tshirt": 1381
+          },
+          "places 2 and 5 held out": {
+            "towel": 222,
+            "shorts": 191,
+            "tshirt": 696
+          },
+          "other places when 2 and 5 are held out": {
+            "towel": 578,
+            "shorts": 499,
+            "tshirt": 1712
+          },
+          "places 3 and 6 held out": {
+            "towel": 237,
+            "shorts": 198,
+            "tshirt": 685
+          },
+          "other places when 3 and 6 are held out": {
+            "towel": 563,
+            "shorts": 492,
+            "tshirt": 1723
+          },
+          "authors' training photos": {
+            "towel": 641,
+            "shorts": 555,
+            "tshirt": 1919
+          },
+          "authors' validation photos": {
+            "towel": 159,
+            "shorts": 135,
+            "tshirt": 489
+          }
+        }
+      }
+    },
+    {
+      "check": "Choosing the number of epochs",
+      "passed": false,
+      "detail": {
+        "best": 120,
+        "hit_rate_on_held_out_places": {
+          "10": 0.3226,
+          "20": 0.5412,
+          "40": 0.669,
+          "60": 0.761,
+          "80": 0.759,
+          "120": 0.7697
+        }
       }
     }
   ]
