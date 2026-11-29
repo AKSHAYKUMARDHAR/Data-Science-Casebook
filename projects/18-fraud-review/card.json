@@ -1,0 +1,39 @@
+{
+  "n": 18,
+  "slug": "fraud-review",
+  "title": "Which card transactions should a fraud team check first?",
+  "subtitle": "Comparing LightGBM with simpler methods on two days of real card transactions",
+  "brief": {
+    "company": "PayPal",
+    "title": "Fraud Detection",
+    "level": "Advanced"
+  },
+  "summary": "Checking 0.25% of second-day transactions, LightGBM caught 160 of 201 frauds. That passed one test, but two versions of logistic regression caught 164 and 165. LightGBM failed the other test and an extra rule, so I don't recommend a pilot. Its first-day lead didn't last, and two days of 2013 data can't show how well it would work today.",
+  "stats": [
+    {
+      "num": "160 vs 165",
+      "label": "of 201 frauds caught: LightGBM vs better-tuned logistic regression, each checking 349 transactions"
+    },
+    {
+      "num": "Failed test 1",
+      "label": "LightGBM caught 2.0 points less fraud than the better simpler method; it needed at least 5 more",
+      "warn": true
+    },
+    {
+      "num": "No pilot",
+      "label": "I added a tougher comparison after seeing first-day results; LightGBM lost to the original one too",
+      "warn": true
+    }
+  ],
+  "tags": [
+    "Fraud detection",
+    "Imbalanced data",
+    "LightGBM",
+    "Fair baselines",
+    "Time-based validation"
+  ],
+  "dataset": {
+    "name": "Credit Card Fraud Detection, ULB Machine Learning Group and Worldline (284,807 transactions, 2013)",
+    "url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud"
+  }
+}

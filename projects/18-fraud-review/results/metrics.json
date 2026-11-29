@@ -1,0 +1,121 @@
+{
+  "outcome_of_tests_1_and_2": "failed",
+  "tests": {
+    "1_better_than_simpler_methods": {
+      "best_simple_method": "B2",
+      "difference": -0.01990049751243772,
+      "ci90": [
+        -0.0434782608695653,
+        0.004936213212075265
+      ],
+      "meets_bar": false
+    },
+    "2_good_enough": {
+      "fraud_caught": 0.7960199004975125,
+      "ci90": [
+        0.7484012472913694,
+        0.8339126460795195
+      ],
+      "meets_bar": true
+    }
+  },
+  "extra_pilot_rule_vs_B2+": {
+    "candidate_minus_B2+": -0.02487562189054726,
+    "ci90": [
+      -0.05235602094240833,
+      -0.004975124378109536
+    ],
+    "meets_bar": false,
+    "B2+_chose_its_lowest_C": false
+  },
+  "recommend_pilot": false,
+  "options_chosen_on_first_day": {
+    "B2": {
+      "C": 0.01,
+      "balanced": false
+    },
+    "B2+": {
+      "C": 0.0003,
+      "balanced": false
+    },
+    "candidate": {
+      "trees": 200,
+      "leaves": 7,
+      "min_rows_per_leaf": 100
+    }
+  },
+  "second_day_results": {
+    "B1": {
+      "transactions": 139490,
+      "checks": 349,
+      "frauds": 201,
+      "frauds_found": 1,
+      "fraud_caught": 0.004975124378109453,
+      "precision": 0.0028653295128939827,
+      "highest_possible_precision": 0.5759312320916905,
+      "fraud_value_caught": 0.08138095775855635,
+      "average_precision": 0.001786934082193848,
+      "fraud_caught_ci90": [
+        0.0,
+        0.014855179547805523
+      ]
+    },
+    "B2": {
+      "transactions": 139490,
+      "checks": 349,
+      "frauds": 201,
+      "frauds_found": 164,
+      "fraud_caught": 0.8159203980099502,
+      "precision": 0.4699140401146132,
+      "highest_possible_precision": 0.5759312320916905,
+      "fraud_value_caught": 0.6295883425942054,
+      "average_precision": 0.7271352453679025,
+      "fraud_caught_ci90": [
+        0.7643545534924845,
+        0.8518613000755858
+      ]
+    },
+    "B2+": {
+      "transactions": 139490,
+      "checks": 349,
+      "frauds": 201,
+      "frauds_found": 165,
+      "fraud_caught": 0.8208955223880597,
+      "precision": 0.47277936962750716,
+      "highest_possible_precision": 0.5759312320916905,
+      "fraud_value_caught": 0.6397634984467385,
+      "average_precision": 0.8090501876872567,
+      "fraud_caught_ci90": [
+        0.7727272727272727,
+        0.8636452069331447
+      ]
+    },
+    "candidate": {
+      "transactions": 139490,
+      "checks": 349,
+      "frauds": 201,
+      "frauds_found": 160,
+      "fraud_caught": 0.7960199004975125,
+      "precision": 0.4584527220630373,
+      "highest_possible_precision": 0.5759312320916905,
+      "fraud_value_caught": 0.6292434285451787,
+      "average_precision": 0.7683624892648518,
+      "fraud_caught_ci90": [
+        0.7484012472913694,
+        0.8339126460795195
+      ]
+    }
+  },
+  "hour_blocks": 24,
+  "resamples_without_fraud": 0,
+  "without_repeated_inputs": {
+    "transactions_removed": 0,
+    "frauds_removed": 0,
+    "fraud_caught": {
+      "B1": 0.004975124378109453,
+      "B2": 0.8159203980099502,
+      "B2+": 0.8208955223880597,
+      "candidate": 0.7960199004975125
+    }
+  }
+}
