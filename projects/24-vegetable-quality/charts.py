@@ -13,13 +13,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 import numpy as np
 
-from common.casebook import BAD, INK_2, REPO, SERIES, project_dir, results_dir, style
+from common.casebook import BAD, INK_2, REPO, SERIES, SURFACE, project_dir, results_dir, style
 
 LABELS = {"measurements": "Simple measurements", "image": "Small image model"}
 SPLITS = {"random_frames": "Random frames\n(same sweetpotatoes\ncan be in both)", "separate_videos": "Separate videos\n(research station)",
           "new_source": "New source\n(grocery store)"}
 CREDIT = ("Photos: Zhang, Lu and Xu (2025), doi.org/10.5281/zenodo.18100484, CC BY 4.0 (creativecommons.org/licenses/by/4.0). "
-          "Cropped and resized, with the background removed.")
+          "Cropped and resized, with most of the background removed. Thin strips of background are still visible inside some outlines.")
 
 
 def save_examples(examples, folder):
@@ -39,7 +39,8 @@ def draw_examples(plt, out, folder):
     if not titles:
         return
     kinds = list(dict.fromkeys(titles))
-    fig, axes = plt.subplots(len(kinds), 3, figsize=(6.6, 2.3 * len(kinds)), squeeze=False)
+    fig, axes = plt.subplots(len(kinds), 3, figsize=(6.6, 2.6 * len(kinds)), squeeze=False)
+    fig.subplots_adjust(hspace=0.42, bottom=0.07)
     for ax in axes.flat:
         ax.axis("off")
     for row, kind in enumerate(kinds):
@@ -48,7 +49,7 @@ def draw_examples(plt, out, folder):
             axes[row, col].imshow(views[i])
             axes[row, col].text(0.5, -0.06, f"Grade {grades[i]}", transform=axes[row, col].transAxes, ha="center",
                                 va="top", fontsize=8, color=INK_2)
-    fig.text(0.5, 0.0, CREDIT, ha="center", va="top", fontsize=7, color=INK_2, wrap=True)
+    fig.text(0.5, 0.035, CREDIT, ha="center", va="top", fontsize=7, color=INK_2, wrap=True)
     fig.savefig(out / "figures" / "examples.png")
     plt.close(fig)
 
@@ -65,7 +66,7 @@ def draw(out, folder):
         for xi, v in zip(x + shift, values):
             ax.text(xi, v + 0.008, f"{v:.3f}", ha="center", fontsize=9, color=INK_2)
     ax.axhline(0.5, color=INK_2, lw=1, ls="--")
-    ax.text(2.48, 0.507, "Chance", ha="right", fontsize=8, color=INK_2)
+    ax.text(0.5, 0.515, "Chance", ha="center", fontsize=8, color=INK_2)  # in the gap between the first two groups
     ax.set_xticks(x, list(SPLITS.values()))
     ax.grid(axis="x", visible=False)
     ax.set(ylim=(0, 1.08), title="How the test data affects the score", ylabel="AUC")
@@ -82,7 +83,8 @@ def draw(out, folder):
         ax.barh(y, values, 0.5, color=["#a9a8a2", SERIES[0]])
         ax.hlines(y, low, high, color=INK_2, lw=1.5)
         for yi, v, h in zip(y, values, high):
-            ax.text(max(v, h) + 2, yi, f"{v:.0f}%", va="center", fontsize=9, color=INK_2)
+            ax.text(max(v, h) + 2, yi, f"{v:.0f}%", va="center", fontsize=9, color=INK_2, zorder=5,
+                    bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 1.5})
         ax.axvline(limit, color=BAD, lw=1, ls="--")
         ax.grid(axis="y", visible=False)
         ax.set(xlim=(0, 118), title=title, xlabel=f"% (test 2 needs {rule}; lines show 90% intervals)")

@@ -1,0 +1,39 @@
+{
+  "n": 24,
+  "slug": "vegetable-quality",
+  "title": "Can a small model spot damaged sweetpotatoes from a source it hasn't seen?",
+  "subtitle": "Training on sweetpotatoes from a research station, then testing once on grocery-store ones",
+  "brief": {
+    "company": "Ninjacart",
+    "title": "Basic Edge Intelligence System",
+    "level": "Advanced"
+  },
+  "summary": "Two of three tests passed, but not the one for catching damage. On grocery-store sweetpotatoes, a small image model beat simple measurements (AUC 0.766 vs 0.665). It took 9.8 ms per view on a laptop, but caught only 49% of defective views, and the minimum was 80%. Don't use it for a new source. Its AUC was 0.901 on held-out videos from the research station.",
+  "stats": [
+    {
+      "num": "49%",
+      "label": "of defective grocery-store views caught by the image model (the minimum was 80%)",
+      "warn": true
+    },
+    {
+      "num": "0.901 → 0.766",
+      "label": "the image model's AUC on research-station videos kept separate from training, compared with the grocery-store source",
+      "warn": true
+    },
+    {
+      "num": "9.8 ms",
+      "label": "median time per view on one thread of a laptop processor, with a 3.85 MB model (not tested on an edge device)"
+    }
+  ],
+  "tags": [
+    "Computer vision",
+    "Edge AI",
+    "Domain shift",
+    "Data leakage",
+    "Pre-registration"
+  ],
+  "dataset": {
+    "name": "Sweetpotato quality inspection and grading dataset (Zhang, Lu and Xu, Zenodo, CC BY 4.0)",
+    "url": "https://doi.org/10.5281/zenodo.18100484"
+  }
+}

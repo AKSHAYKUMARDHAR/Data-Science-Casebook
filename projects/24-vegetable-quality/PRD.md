@@ -258,3 +258,26 @@ The dataset is licensed under CC BY 4.0. The photos shown in the case study will
 the licence and say what was changed. The dataset itself won't be shared here. Based on its description, it
 doesn't contain personal data. The example photos will be checked for people, names or other personal details
 before anything is published.
+
+## What the results showed about this plan (29 November 2026)
+
+Added after the scored run. The text above is unchanged, and so are the results of all three tests. Nothing
+was scored again.
+
+- **Replacing everything outside the outline with grey didn't remove all the background.** This PRD said it
+  would stop the methods from using the background. But most of the 12 example photos have thin, dark strips
+  of background **inside** the dataset's outlines. The image model uses the whole area inside each outline, so
+  it may have used these strips. They may also have made its results on the new source worse. Colour and
+  texture measurements leave out the outer 5 pixels unless fewer than 200 pixels would be left, so they're
+  less likely to be affected. But they may not remove every strip. Shape uses the whole outline.
+- **Check 1 couldn't find this problem,** because it only changed the background outside a made-up outline.
+  The strips were found by looking at the example photos after the scored run. How many views have them, and
+  how much they affect the scores, hasn't been measured.
+- **The results apply to these methods with the dataset's outlines.** They don't show that the image model
+  uses only the sweetpotato itself. Next time, look at random examples of prepared training views before
+  scoring. Also test whether the edge of a view alone can predict its grade.
+- **The example photos were checked.** The 12 photos show only sweetpotatoes and thin strips of background,
+  with no people, names or other personal details.
+- **Only the charts' layout and photo credit changed after the scored run.** Some labels overlapped, and the
+  credit wrongly said that the background had been removed. `charts.py` redrew them from the saved results
+  and example photos, and `metrics.json` didn't change.

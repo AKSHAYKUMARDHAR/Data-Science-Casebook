@@ -1,0 +1,165 @@
+{
+  "tests": {
+    "test_1": {
+      "auc_gain": {
+        "value": 0.10158119947613242,
+        "ci90": [
+          0.0483088972920548,
+          0.153013880563673
+        ]
+      },
+      "passed": true
+    },
+    "method_used_for_tests_2_and_3": "image",
+    "test_2": {
+      "caught": {
+        "value": 0.48633879781420764,
+        "ci90": [
+          0.40194515922432383,
+          0.5730113820339384
+        ]
+      },
+      "wrongly_flagged": {
+        "value": 0.14049586776859505,
+        "ci90": [
+          0.055938440210017114,
+          0.24060846560846558
+        ]
+      },
+      "passed": false
+    },
+    "test_3": {
+      "bytes": 3849435,
+      "median_ms": 9.811550000449643,
+      "views_timed": 200,
+      "passed": true
+    }
+  },
+  "tests_2_and_3_for_each_method": {
+    "measurements": {
+      "test_2": false,
+      "test_3": true
+    },
+    "image": {
+      "test_2": false,
+      "test_3": true
+    }
+  },
+  "grocery_store": {
+    "measurements": {
+      "auc": {
+        "value": 0.6646485345255837,
+        "ci90": [
+          0.6325121020170146,
+          0.7050973018107058
+        ]
+      },
+      "caught": {
+        "value": 0.2390710382513661,
+        "ci90": [
+          0.18801664285535252,
+          0.2925923341364518
+        ]
+      },
+      "wrongly_flagged": {
+        "value": 0.0371900826446281,
+        "ci90": [
+          0.00584625322997416,
+          0.0756978395566001
+        ]
+      }
+    },
+    "image": {
+      "auc": {
+        "value": 0.7662297340017161,
+        "ci90": [
+          0.7053521089444318,
+          0.8308345036654573
+        ]
+      },
+      "caught": {
+        "value": 0.48633879781420764,
+        "ci90": [
+          0.40194515922432383,
+          0.5730113820339384
+        ]
+      },
+      "wrongly_flagged": {
+        "value": 0.14049586776859505,
+        "ci90": [
+          0.055938440210017114,
+          0.24060846560846558
+        ]
+      }
+    }
+  },
+  "grocery_store_average_precision": {
+    "measurements": 0.8699586571115034,
+    "image": 0.9072623235687394
+  },
+  "grocery_store_caught_by_grade": {
+    "measurements": {
+      "grade_2": 0.15203426124197003,
+      "grade_3": 0.39245283018867927
+    },
+    "image": {
+      "grade_2": 0.36616702355460384,
+      "grade_3": 0.6981132075471698
+    }
+  },
+  "views_by_grade": {
+    "research station": {
+      "1": 792,
+      "2": 605,
+      "3": 1329
+    },
+    "grocery store": {
+      "1": 242,
+      "2": 467,
+      "3": 265
+    }
+  },
+  "auc_by_split": {
+    "measurements": {
+      "random_frames": 0.93076152619903,
+      "separate_videos": 0.9022623251389762,
+      "new_source": 0.6646485345255837
+    },
+    "image": {
+      "random_frames": 0.9293506173492533,
+      "separate_videos": 0.9005363939010508,
+      "new_source": 0.7662297340017161
+    }
+  },
+  "research_station_at_the_cutoff": {
+    "measurements": {
+      "caught": 0.9002068252326784,
+      "wrongly_flagged": 0.2335858585858586
+    },
+    "image": {
+      "caught": 0.9002068252326784,
+      "wrongly_flagged": 0.23484848484848486
+    }
+  },
+  "settings": {
+    "measurements": 100,
+    "image": 0.001
+  },
+  "cutoffs": {
+    "measurements": 0.46837379028657516,
+    "image": 0.3812414799230421
+  },
+  "size_and_speed": {
+    "measurements": {
+      "bytes": 176268,
+      "median_ms": 23.47844999167137,
+      "views_timed": 200
+    },
+    "image": {
+      "bytes": 3849435,
+      "median_ms": 9.811550000449643,
+      "views_timed": 200
+    }
+  },
+  "resamples_drawn_again": 0
+}
