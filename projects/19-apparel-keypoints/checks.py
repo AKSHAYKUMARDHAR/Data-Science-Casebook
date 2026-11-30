@@ -171,8 +171,9 @@ def rule_examples():
         "hidden points don't count, and there must be six places":
             not core.training_groups(hidden_shorts)[1] and not groups_ok(lambda i: i["place"] != 6),
         "ties between numbers of epochs keep the smaller one": core.best_epochs({10: 0.5, 20: 0.7, 40: 0.7}) == 20,
-        "10 and 120 epochs are at the ends of the range":
-            core.inside_range(20) and core.inside_range(80) and not core.inside_range(10) and not core.inside_range(120),
+        "the nine options are right, and only 10 and 320 epochs are at the ends of the range":
+            core.EPOCH_OPTIONS == [10, 20, 40, 60, 80, 120, 160, 240, 320]
+            and [e for e in core.EPOCH_OPTIONS if not core.inside_range(e)] == [10, 320],
         "the average shape is used if the simple methods tie":
             core.better_simple({"average_shape": 0.5, "closest_outline": 0.5}) == "average_shape"
             and core.better_simple({"average_shape": 0.5, "closest_outline": 0.6}) == "closest_outline",

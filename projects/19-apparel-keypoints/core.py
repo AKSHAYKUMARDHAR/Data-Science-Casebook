@@ -28,7 +28,8 @@ MEASUREMENTS = {
 }
 PAIRS = {k: [(NAMES[k].index(a), NAMES[k].index(b)) for a, b in pairs] for k, pairs in MEASUREMENTS.items()}
 HIT, CLOSE, ATTENTION, MIN_DISTANCE = 0.05, 0.05, 0.10, 10.0
-EPOCH_OPTIONS = [10, 20, 40, 60, 80, 120]
+# 160, 240 and 320 were added after 120, then the highest option, was best (see the PRD note of 30 November 2026).
+EPOCH_OPTIONS = [10, 20, 40, 60, 80, 120, 160, 240, 320]
 MIN_GAIN, MIN_WINS = 0.10, 7
 MIN_CLOSE, MIN_PLACE_CLOSE, MIN_PLACES = 0.80, 0.70, 6
 MIN_AUC, MIN_AUC_LOW, MIN_EACH = 0.70, 0.60, 20
