@@ -318,3 +318,42 @@ the failed check, are saved in commit `acdcd2b`.
 **The model, test photos, tests, limits and everything else stay the same.** Shorts still count equally in
 each test, although they have the fewest training photos. The case study will say that the ZIP doesn't match
 the authors' table.
+
+## More options for the number of epochs (30 November 2026)
+
+Added after the second `--check`, and before the code was changed. The text above is unchanged. **This change
+was made after seeing the hit rates below, which come from held-out training places. No final models had been
+trained, and no predictions had been made for the test photos.** Akshay approved this change.
+
+**What happened:** all 25 checks passed, and all three folds ran. The best number of epochs was **120, the
+highest option**, so the script stopped before training the final models, as planned. The results are saved in
+commit `af2e128`. These are the average hit rates across the folds:
+
+| Epochs | 10 | 20 | 40 | 60 | 80 | 120 |
+|---|---|---|---|---|---|---|
+| Hit rate | 32.26% | 54.12% | 66.90% | 76.10% | 75.90% | 76.97% |
+
+- **More training might help, or it might not.** The hit rate barely changes after 60 epochs. 120 is only 0.87
+  points ahead of 60 and 1.07 ahead of 80. Each fold was trained once, so differences this small could be
+  random variation.
+- **The simple methods have no settings to choose,** so only the model could be held back by a range that's
+  too short. Adding options can only change the model's results.
+
+**What changes:**
+
+1. **The options are now 10, 20, 40, 60, 80, 120, 160, 240 and 320.** The folds, the rule for choosing between
+   the options and the rule for ties stay the same. They still use only the training photos.
+2. **The best choice still can't be at either end, so it must not be 10 or 320.** If it is, the final models
+   aren't trained, the test photos aren't scored, and Akshay is asked what to do. **The range won't be extended
+   again.** The choice would be between using the best option, with a note that it was at the end of the
+   range, and stopping the project.
+3. **All three folds start again,** because their models weren't saved. The choice uses only the new run's
+   results. Training on a graphics card may not give exactly the same numbers, so the first six may differ from
+   the table above. Both sets of results will be kept and reported.
+
+**The chosen option's hit rate on held-out places may be slightly more flattering than before,** because it's
+now the highest of nine instead of six. It's still only used to choose the number of epochs, and for the
+comparison of splits described above. It isn't used in the three tests.
+
+**The model, test photos, tests, limits and everything else stay the same.** The case study will say that the
+range was extended once, and why.
