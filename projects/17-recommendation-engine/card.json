@@ -1,0 +1,15 @@
+{
+  "n": 17,
+  "slug": "recommendation-engine",
+  "title": "What should this viewer watch next?",
+  "subtitle": "Top-10 recommendations on MovieLens 1M, tested on the future, not a random split",
+  "brief": {"company": "Zee", "title": "Recommendation Engine", "level": "Advanced"},
+  "summary": "With a time-based split, 'popular right now' (NDCG@10 0.209) is nearly as accurate as the best personalised model, EASE (0.216): +3% against a +20% bar, gate failed. Personalisation's value is breadth: its rows cover 19% of the catalogue vs 3% for popularity.",
+  "stats": [
+    {"num": "0.216 vs 0.209", "label": "NDCG@10: EASE vs 'popular now' on the future test period"},
+    {"num": "19% vs 3%", "label": "of the catalogue surfaced in top-10 rows: personalised vs popular"},
+    {"num": "Gate failed", "label": "+3% lift, CI includes zero; bar was +20%", "warn": true}
+  ],
+  "tags": ["Recommender systems", "EASE", "Collaborative filtering", "Temporal evaluation", "NDCG"],
+  "dataset": {"name": "MovieLens 1M (1,000,209 ratings, 6,040 users)", "url": "https://grouplens.org/datasets/movielens/1m/"}
+}

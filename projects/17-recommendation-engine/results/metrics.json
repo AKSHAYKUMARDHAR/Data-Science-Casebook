@@ -1,0 +1,51 @@
+{
+  "ratings": 1000209,
+  "users": 6040,
+  "movies": 3706,
+  "test_users": 1114,
+  "split_dates": {
+    "validation_from": "2000-11-23",
+    "test_from": "2000-12-02"
+  },
+  "validation_ndcg@10": {
+    "popularity": 0.16983352104535465,
+    "itemknn_k50": 0.11296056578741073,
+    "itemknn_k200": 0.12378283883707947,
+    "ease_l200": 0.12489111596918338,
+    "ease_l500": 0.1294644886176677,
+    "ease_l1500": 0.1365619593577502
+  },
+  "chosen": "ease",
+  "test": {
+    "popularity": {
+      "ndcg@10": 0.20913594292723192,
+      "recall@10": 0.2090881565073666,
+      "catalogue_coverage": 0.03264975715056665,
+      "ndcg@10_users_lt50_ratings": 0.21604273128397786,
+      "ndcg@10_users_ge50_ratings": 0.2074554966529343
+    },
+    "itemknn": {
+      "ndcg@10": 0.1944486030657861,
+      "recall@10": 0.18664401128494487,
+      "catalogue_coverage": 0.19670804101457096,
+      "ndcg@10_users_lt50_ratings": 0.21159373789056857,
+      "ndcg@10_users_ge50_ratings": 0.19027713053029213
+    },
+    "ease": {
+      "ndcg@10": 0.21621444598015752,
+      "recall@10": 0.2061354763329629,
+      "catalogue_coverage": 0.19158121964382083,
+      "ndcg@10_users_lt50_ratings": 0.23411244851433616,
+      "ndcg@10_users_ge50_ratings": 0.2118597980421542
+    }
+  },
+  "gate": {
+    "relative_lift": 0.03384642043758368,
+    "ci90": [
+      -0.018954922468074495,
+      0.08723580078541904
+    ],
+    "passed": false
+  },
+  "share_cold_users": 0.19569120287253142
+}

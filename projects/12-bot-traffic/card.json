@@ -1,0 +1,38 @@
+{
+  "n": 12,
+  "slug": "bot-traffic",
+  "title": "Which sessions are bots, even when they claim to be browsers?",
+  "subtitle": "A year of real web-server logs, and a 0.998 AUC that mostly measured my own labelling rule",
+  "brief": {
+    "company": "Akamai",
+    "title": "Network Optimization",
+    "level": "Intermediate"
+  },
+  "summary": "Built a behavioural bot detector on 858,067 real web requests. Its 0.998 AUC mostly reflects my labelling rule, which a one-line rule can nearly reproduce, so it isn't evidence that disguised bots can be found. The gate failed too. The labels do show that declared automation and exploit scanners make up 61% of requests.",
+  "stats": [
+    {
+      "num": "61%",
+      "label": "of requests came from sessions that declare automation or probe for exploits"
+    },
+    {
+      "num": "95.6%",
+      "label": "of labelled bots caught by a one-line rule, so AUC 0.998 isn't evidence"
+    },
+    {
+      "num": "Gate failed",
+      "label": "7.3% of human-labelled sessions flagged; the limit was 2%",
+      "warn": true
+    }
+  ],
+  "tags": [
+    "Bot detection",
+    "Weak supervision",
+    "Label leakage",
+    "LightGBM",
+    "Web logs"
+  ],
+  "dataset": {
+    "name": "SecRepo Apache access logs, Nov 2025 - Nov 2026 (858,067 requests)",
+    "url": "https://www.secrepo.com/self.logs/"
+  }
+}

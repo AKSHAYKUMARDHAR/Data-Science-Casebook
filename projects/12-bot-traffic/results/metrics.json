@@ -1,0 +1,169 @@
+{
+  "requests": 858067,
+  "sessions": 333626,
+  "label_counts": {
+    "unknown": 173879,
+    "declared bot": 135911,
+    "scanner (browser UA)": 20894,
+    "human-like": 2942
+  },
+  "train_sessions": 126295,
+  "test_sessions": 33452,
+  "unknown_test_sessions": 49550,
+  "rule": {
+    "min_requests": 74.47999999999956,
+    "min_rate_per_min": 23.0
+  },
+  "test": {
+    "auc_model": 0.9982634576206,
+    "model": {
+      "bot_recall": 0.9943068164332974,
+      "human_fpr": 0.07314524555903866
+    },
+    "rate_rule": {
+      "bot_recall": 0.0023388213571318667,
+      "human_fpr": 0.0010449320794148381
+    },
+    "recall_by_kind": {
+      "declared bot": {
+        "flag": 0.994,
+        "rule": 0.002
+      },
+      "scanner (browser UA)": {
+        "flag": 0.995,
+        "rule": 0.016
+      }
+    },
+    "human_sessions": 957,
+    "human_sessions_flagged": 70
+  },
+  "gate": {
+    "recall_gap": 0.9919679950761656,
+    "ci90": [
+      0.991153688713635,
+      0.9927790135549419
+    ],
+    "human_fpr_ok": false,
+    "passed": false
+  },
+  "unknown_flagged_share": 0.9980221997981836,
+  "traffic_share_test_period": {
+    "sessions_automated_or_flagged": 0.988132816076721,
+    "requests_automated_or_flagged": 0.9730394022773494,
+    "bytes_automated_or_flagged": 0.978515891425432,
+    "requests_from_unknown_pool_flagged": 0.35986253249083733
+  },
+  "feature_gain_share": {
+    "ref_share": 0.3906,
+    "bytes_per_req": 0.217,
+    "rate_per_min": 0.1284,
+    "robots": 0.0434,
+    "n": 0.0355,
+    "dur_s": 0.0314,
+    "s2xx": 0.0268,
+    "path_div": 0.0255,
+    "dt_mean": 0.0203,
+    "s404": 0.0171,
+    "dt_min": 0.015,
+    "s3xx": 0.0136,
+    "hour": 0.0126,
+    "dt_std": 0.0097,
+    "head_share": 0.0074,
+    "s429": 0.0053,
+    "post_share": 0.0004,
+    "s4xx_other": 0.0,
+    "s5xx": 0.0
+  },
+  "top_declared_agents_test_requests": {
+    "curl": 34885,
+    "amazonbot": 16207,
+    "wget": 8547,
+    "dotbot": 5549,
+    "bingbot": 4193,
+    "ahrefsbot": 3953,
+    "mj12bot": 3092,
+    "petalbot": 2757,
+    "googlebot": 1436,
+    "semrushbot": 1159,
+    "bytespider": 768,
+    "go-http-client": 242
+  },
+  "validity_check": {
+    "one_request_session_share": {
+      "declared bot": 0.7707691062533569,
+      "human-like": 0.0,
+      "scanner (browser UA)": 0.24997606968507705,
+      "unknown": 0.9214453729317514
+    },
+    "single_feature_auc_test": {
+      "n": 0.910907119703168,
+      "ref_share": 0.8614973479562726,
+      "bytes_per_req": 0.7576924060176126,
+      "dt_min": 0.7728715116207091,
+      "rate_per_min": 0.9201797463254132
+    },
+    "one_line_rule_2plus_requests_with_referrer": {
+      "bot_recall": 0.9556854900753962,
+      "human_fpr": 0.12225705329153605
+    },
+    "stricter_retest": {
+      "humans": {
+        "train": 123,
+        "valid": 95,
+        "test": 134
+      },
+      "bots": {
+        "train": 15585,
+        "valid": 1731,
+        "test": 3014
+      },
+      "auc": 0.983882429260466,
+      "bot_recall": 0.76542800265428,
+      "human_fpr": 0.007462686567164179,
+      "recall_by_kind": {
+        "declared bot": 0.741,
+        "scanner (browser UA)": 0.88
+      },
+      "unknown_sessions": 747,
+      "unknown_flagged_share": 0.5836680053547524
+    }
+  },
+  "probe_requests_test": {
+    "requests": 13659,
+    "status_share": {
+      "404": 0.525,
+      "301": 0.422,
+      "429": 0.047,
+      "418": 0.004,
+      "200": 0.002
+    }
+  },
+  "declared_empty_user_agent_request_share": 0.0016603123847005288,
+  "missing_days": [
+    "2026-03-08",
+    "2026-10-28",
+    "2026-11-20"
+  ],
+  "labelled_traffic_share_test_period": {
+    "unknown": {
+      "sessions": 0.5969735669020023,
+      "requests": 0.366812037107527,
+      "bytes": 0.3783155259762136
+    },
+    "declared bot": {
+      "sessions": 0.37435242524276524,
+      "requests": 0.5305767327540267,
+      "bytes": 0.5925692862822187
+    },
+    "human-like": {
+      "sessions": 0.01152984265439387,
+      "requests": 0.021517362885947643,
+      "bytes": 0.007054800468855301
+    },
+    "scanner (browser UA)": {
+      "sessions": 0.017144165200838533,
+      "requests": 0.08109386725249866,
+      "bytes": 0.022060387272712402
+    }
+  }
+}
