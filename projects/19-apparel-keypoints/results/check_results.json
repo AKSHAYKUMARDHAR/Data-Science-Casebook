@@ -1,8 +1,6 @@
 {
-  "all_passed": false,
-  "failed": [
-    "Choosing the number of epochs"
-  ],
+  "all_passed": true,
+  "failed": [],
   "results": [
     {
       "check": "1. Examples worked out by hand",
@@ -298,16 +296,19 @@
     },
     {
       "check": "Choosing the number of epochs",
-      "passed": false,
+      "passed": true,
       "detail": {
-        "best": 120,
+        "best": 240,
         "hit_rate_on_held_out_places": {
           "10": 0.3226,
           "20": 0.5412,
           "40": 0.669,
           "60": 0.761,
           "80": 0.759,
-          "120": 0.7697
+          "120": 0.7734,
+          "160": 0.7727,
+          "240": 0.8157,
+          "320": 0.7641
         }
       }
     }
