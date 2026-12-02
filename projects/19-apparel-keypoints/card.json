@@ -1,0 +1,39 @@
+{
+  "n": 19,
+  "slug": "apparel-keypoints",
+  "title": "Can a small model find and measure key points on clothes it hasn't seen, in places it hasn't seen?",
+  "subtitle": "Key points and measurements on towels, shorts and T-shirts, tested once on new items in new places",
+  "brief": {
+    "company": "High Peak Software",
+    "title": "Apparel Keypoint Detection",
+    "level": "Advanced"
+  },
+  "summary": "One of three tests passed. On 980 photos of new items in new places, a small model found 74.3% of key points, only 2.8 points more than copying them from the closest training outline, and 59% of its measurements were within 5% (the minimum was 80%). Don't use it to measure clothes. Its low confidence did pick out photos that need checking (AUC 0.85).",
+  "stats": [
+    {
+      "num": "74.3% vs 71.5%",
+      "label": "of key points found: small model vs copying the closest training outline (it needed a 10-point lead)",
+      "warn": true
+    },
+    {
+      "num": "59%",
+      "label": "of measurements within 5% of the labelled distance (the minimum was 80%)",
+      "warn": true
+    },
+    {
+      "num": "AUC 0.85",
+      "label": "for finding photos that need checking, using the model's low confidence (test passed)"
+    }
+  ],
+  "tags": [
+    "Computer vision",
+    "Keypoint detection",
+    "U-Net",
+    "Generalisation",
+    "Pre-registration"
+  ],
+  "dataset": {
+    "name": "aRTF Clothes (Lips, De Gusseme and wyffels, Zenodo, CC BY 4.0)",
+    "url": "https://doi.org/10.5281/zenodo.10875542"
+  }
+}

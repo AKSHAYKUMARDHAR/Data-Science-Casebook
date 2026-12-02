@@ -1,0 +1,319 @@
+{
+  "all_passed": true,
+  "failed": [],
+  "results": [
+    {
+      "check": "1. Examples worked out by hand",
+      "passed": true,
+      "detail": {
+        "correct": 54,
+        "of": 54,
+        "failed": []
+      }
+    },
+    {
+      "check": "2. Random changes",
+      "passed": true,
+      "detail": {
+        "changes": 300,
+        "positions_compared": 300,
+        "largest_difference_in_pixels": 0.0805,
+        "changes_with_a_visible_point_outside": 0,
+        "changes_in_the_wrong_order": 0
+      }
+    },
+    {
+      "check": "3. Made-up towels it can learn",
+      "passed": true,
+      "detail": {
+        "hit_rate": 1.0
+      }
+    },
+    {
+      "check": "4. Made-up towels with shuffled labels",
+      "passed": true,
+      "detail": {
+        "hit_rate": 0.1
+      }
+    },
+    {
+      "check": "5. The ZIP file's size and MD5 code",
+      "passed": true,
+      "detail": {
+        "bytes": 309381398,
+        "md5": "1b342fb06d3112f193b935c8b0d7d768"
+      }
+    },
+    {
+      "check": "5. The ZIP file's paths",
+      "passed": true,
+      "detail": {
+        "zip_files": 4,
+        "problems": []
+      }
+    },
+    {
+      "check": "5. The files to take out",
+      "passed": true,
+      "detail": {
+        "files": 1513,
+        "bytes": 271278378,
+        "problems": []
+      }
+    },
+    {
+      "check": "5. The extracted files",
+      "passed": true,
+      "detail": {
+        "problems": []
+      }
+    },
+    {
+      "check": "6. towel train: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 210,
+        "expected": 210,
+        "left_out": 0,
+        "unreadable": 0,
+        "wrong_size": 0,
+        "no_place_in_path": 0
+      }
+    },
+    {
+      "check": "6. shorts train: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 104,
+        "expected": 104,
+        "left_out": 0,
+        "unreadable": 0,
+        "wrong_size": 0,
+        "no_place_in_path": 0
+      }
+    },
+    {
+      "check": "6. tshirt train: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 210,
+        "expected": 210,
+        "left_out": 0,
+        "unreadable": 0,
+        "wrong_size": 0,
+        "no_place_in_path": 0
+      }
+    },
+    {
+      "check": "6. towel test: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 400,
+        "expected": 400,
+        "left_out": 0,
+        "unreadable": 0,
+        "wrong_size": 0,
+        "no_place_in_path": 0
+      }
+    },
+    {
+      "check": "6. shorts test: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 180,
+        "expected": 180,
+        "left_out": 0,
+        "unreadable": 0,
+        "wrong_size": 0,
+        "no_place_in_path": 0
+      }
+    },
+    {
+      "check": "6. tshirt test: photos and labels",
+      "passed": true,
+      "detail": {
+        "photos": 400,
+        "expected": 400,
+        "left_out": 0,
+        "unreadable": 0,
+        "wrong_size": 0,
+        "no_place_in_path": 0
+      }
+    },
+    {
+      "check": "6. train: places",
+      "passed": true,
+      "detail": {
+        "places": 6,
+        "expected": 6
+      }
+    },
+    {
+      "check": "6. test: places",
+      "passed": true,
+      "detail": {
+        "places": 8,
+        "expected": 8
+      }
+    },
+    {
+      "check": "6. No photos in both training and test",
+      "passed": true,
+      "detail": {
+        "exact_copies": 0,
+        "same_paths": 0
+      }
+    },
+    {
+      "check": "6. The ordering rule gives the same order as the label files",
+      "passed": true,
+      "detail": {
+        "training_photos": 524,
+        "same_order_percent": 97.71
+      }
+    },
+    {
+      "check": "7. towel train: visible points and measurements",
+      "passed": true,
+      "detail": {
+        "visible_points": 800,
+        "usable_measurements": 772
+      }
+    },
+    {
+      "check": "7. shorts train: visible points and measurements",
+      "passed": true,
+      "detail": {
+        "visible_points": 690,
+        "usable_measurements": 489
+      }
+    },
+    {
+      "check": "7. tshirt train: visible points and measurements",
+      "passed": true,
+      "detail": {
+        "visible_points": 2408,
+        "usable_measurements": 1372
+      }
+    },
+    {
+      "check": "7. towel test: visible points and measurements",
+      "passed": true,
+      "detail": {
+        "visible_points": 1539,
+        "usable_measurements": 1485
+      }
+    },
+    {
+      "check": "7. shorts test: visible points and measurements",
+      "passed": true,
+      "detail": {
+        "visible_points": 1197,
+        "usable_measurements": 835
+      }
+    },
+    {
+      "check": "7. tshirt test: visible points and measurements",
+      "passed": true,
+      "detail": {
+        "visible_points": 4684,
+        "usable_measurements": 2692
+      }
+    },
+    {
+      "check": "7. Every training and held-out group has all three types of clothes",
+      "passed": true,
+      "detail": {
+        "training_photos_in_each_place": {
+          "towel": {
+            "1": 30,
+            "2": 30,
+            "3": 30,
+            "4": 60,
+            "5": 30,
+            "6": 30
+          },
+          "shorts": {
+            "1": 14,
+            "2": 14,
+            "3": 14,
+            "4": 32,
+            "5": 15,
+            "6": 15
+          },
+          "tshirt": {
+            "1": 30,
+            "2": 30,
+            "3": 30,
+            "4": 60,
+            "5": 30,
+            "6": 30
+          }
+        },
+        "visible_points": {
+          "places 1 and 4 held out": {
+            "towel": 341,
+            "shorts": 301,
+            "tshirt": 1027
+          },
+          "other places when 1 and 4 are held out": {
+            "towel": 459,
+            "shorts": 389,
+            "tshirt": 1381
+          },
+          "places 2 and 5 held out": {
+            "towel": 222,
+            "shorts": 191,
+            "tshirt": 696
+          },
+          "other places when 2 and 5 are held out": {
+            "towel": 578,
+            "shorts": 499,
+            "tshirt": 1712
+          },
+          "places 3 and 6 held out": {
+            "towel": 237,
+            "shorts": 198,
+            "tshirt": 685
+          },
+          "other places when 3 and 6 are held out": {
+            "towel": 563,
+            "shorts": 492,
+            "tshirt": 1723
+          },
+          "authors' training photos": {
+            "towel": 641,
+            "shorts": 555,
+            "tshirt": 1919
+          },
+          "authors' validation photos": {
+            "towel": 159,
+            "shorts": 135,
+            "tshirt": 489
+          }
+        }
+      }
+    },
+    {
+      "check": "8. The plan is committed and unchanged",
+      "passed": true,
+      "detail": {
+        "committed": true,
+        "unchanged": true,
+        "sha256": "a02ec2cca77fbfb2533efe0ee49ff34965032a2008162d1fe8c977db429da56c"
+      }
+    },
+    {
+      "check": "8. The plan matches the saved models and dataset",
+      "passed": true,
+      "detail": {
+        "model_sha256": {
+          "final": "477948ad9ef5692ec1fdc75dcde9c6d2ebd5faaf809336d8996eeb2b041b2786",
+          "random_split": "a9caede316e8290a5125a7335950333d378aa4a95911c7e3f738c0695f75dc81"
+        },
+        "training_photos": 524,
+        "epochs": 240
+      }
+    }
+  ]
+}
