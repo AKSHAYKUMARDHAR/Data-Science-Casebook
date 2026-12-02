@@ -35,3 +35,24 @@ matches them to the IDs here:
 | `116830b` | `f6f1b38` | 24 vegetable quality: code for review, NOT RUN (nothing installed or downloaded) |
 | `0dd7ece` | `a1ce820` | 24 vegetable quality: check results, before the grocery-store photos are scored |
 | `5ebf131` | `6165970` | 24 vegetable quality: scored on grocery-store views (tests 1 and 3 pass, test 2 fails), PRD note, case study and card |
+
+## Added on 2 December 2026: project 19
+
+I added project 19 after the first publication. Its commits were copied onto the end of this history, with their
+original messages and dates. Each one contains the same versions of 19's files as the private commit, and its first
+commit contains only the PRD. Their dates are earlier than the commit before them, because I built it while I was preparing the first publication.
+
+| Private | Public | Commit |
+|---|---|---|
+| `e869944` | `56a11d2` | 19 apparel keypoints: PRD only, before any code or data download |
+| `100917b` | `76ceee1` | 19 apparel keypoints: PRD clarifications, before any code or data download |
+| `d738138` | `fcbe14c` | 19 apparel keypoints: code for review, NOT RUN (nothing downloaded) |
+| `acdcd2b` | `3b57b54` | 19 apparel keypoints: check results, shorts training photos don't match the authors' table (104 of 112), not trained |
+| `b6ed33f` | `0e2f862` | 19 apparel keypoints: PRD note on 104 shorts training photos, before the code changes |
+| `e2678b2` | `520f15a` | 19 apparel keypoints: expect 104 shorts training photos and check every training group, NOT RUN since these changes |
+| `af2e128` | `7f1b0fc` | 19 apparel keypoints: second check results, best epochs at the end of the range (120), final models not trained |
+| `bd70db7` | `ff4f274` | 19 apparel keypoints: PRD note on adding 160, 240 and 320 epochs, before the code changes |
+| `916c7b8` | `0f13191` | 19 apparel keypoints: add 160, 240 and 320 epochs, NOT RUN since this change |
+| `dcfd934` | `b1d3a94` | 19 apparel keypoints: third check results and plan (240 epochs), before the scored run |
+| `a3fb57b` | `7a9a51c` | 19 apparel keypoints: scored once on 980 test photos (test 3 passes, tests 1 and 2 fail), case study and card |
+| `aa118df` | `0279a53` | 19 apparel keypoints: fix one phrase in the README |
