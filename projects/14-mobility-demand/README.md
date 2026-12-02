@@ -27,7 +27,7 @@ that fell outside the file's month or had no known pickup zone in the city.
 
 **Terms:** NYC Open Data's [FAQ](https://www.nyc.gov/opendata/get-started/FAQs) says, "There are no
 restrictions on the use of Open Data." **I haven't confirmed that this covers the monthly files on the
-commission's site, which I used.** No page I read names a licence. I don't share the trip files. This isn't
+commission's site, which I used.** No page I read names a licence. nyc.gov's [terms of use](https://www.nyc.gov/main/terms-of-use) say that information on NYC.gov belongs to the City and that "All rights are reserved". They don't mention data files. I don't share the trip files. This isn't
 legal advice.
 
 ## What I did
