@@ -1,0 +1,59 @@
+{
+  "C": 1,
+  "trees": 100,
+  "inputs": [
+    "log_amount",
+    "guaranteed_share",
+    "interest_rate",
+    "jobs_supported",
+    "fixed_or_variable",
+    "processing_method",
+    "revolver",
+    "business_type",
+    "business_age",
+    "franchise",
+    "naics4",
+    "state",
+    "collateral"
+  ],
+  "scorecard_inputs": [
+    "log_amount",
+    "guaranteed_share",
+    "business_type",
+    "business_age",
+    "franchise",
+    "revolver",
+    "fixed_or_variable",
+    "collateral"
+  ],
+  "file": {
+    "name": "FOIA_7a_FY2010_FY2019_asof_260930.csv",
+    "bytes": 255300948,
+    "sha256": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2"
+  },
+  "as_of": "2026-09-30",
+  "loans": {
+    "train": 4574,
+    "choose": 1780,
+    "test": 5998
+  },
+  "choose_results": {
+    "B1": 0.6252548036758563,
+    "B2": {
+      "0.001": 0.6427276524644946,
+      "0.01": 0.6424352548036759,
+      "0.1": 0.6504720133667502,
+      "1": 0.6534544695071011,
+      "10": 0.6512573099415204,
+      "100": 0.6484837092731829
+    },
+    "model": {
+      "50": 0.5668629908103593,
+      "100": 0.5723266499582289,
+      "200": 0.5634711779448622,
+      "400": 0.5683959899749373,
+      "800": 0.5373308270676692,
+      "1600": 0.5130952380952382
+    }
+  }
+}

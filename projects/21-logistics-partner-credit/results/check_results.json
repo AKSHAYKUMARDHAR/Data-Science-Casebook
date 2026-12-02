@@ -1,0 +1,193 @@
+{
+  "all_passed": true,
+  "failed": [],
+  "results": [
+    {
+      "check": "1. Examples worked out by hand",
+      "passed": true,
+      "detail": {
+        "correct": 33,
+        "of": 33,
+        "failed": []
+      }
+    },
+    {
+      "check": "5. Made-up data",
+      "passed": true,
+      "detail": {
+        "planted_pattern_auc": 0.8245869715073529,
+        "shuffled_labels_auc": 0.4756852655224611,
+        "passed": true
+      }
+    },
+    {
+      "check": "2. Exactly one CSV file in data/raw/sba_foia",
+      "passed": true,
+      "detail": {
+        "files": [
+          "FOIA_7a_FY2010_FY2019_asof_260930.csv"
+        ]
+      }
+    },
+    {
+      "check": "2. The file's columns match the dictionary's 7(a) fields (ignoring case and spaces)",
+      "passed": true,
+      "detail": {
+        "name": "FOIA_7a_FY2010_FY2019_asof_260930.csv",
+        "bytes": 255300948,
+        "sha256": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2",
+        "columns": 42,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "check": "2. One AsOfDate, and approval years cover FY2010-FY2019",
+      "passed": true,
+      "detail": {
+        "as_of": [
+          "2026-09-30"
+        ],
+        "loans_by_year": {
+          "2010": 47000,
+          "2011": 53710,
+          "2012": 44376,
+          "2013": 46395,
+          "2014": 52044,
+          "2015": 63461,
+          "2016": 64074,
+          "2017": 62430,
+          "2018": 60354,
+          "2019": 51907
+        },
+        "programs": {
+          " 7A": 545751
+        }
+      }
+    },
+    {
+      "check": "2. Loans in each part",
+      "passed": true,
+      "detail": {
+        "train": 4574,
+        "choose": 1780,
+        "test": 5998,
+        "loans_in_population_by_year": {
+          "2010": 1394,
+          "2011": 1660,
+          "2012": 1520,
+          "2013": 1780,
+          "2014": 2610,
+          "2015": 3388
+        },
+        "statuses_in_train_and_choose": {
+          "P I F": 5880,
+          "CHGOFF": 415,
+          "EXEMPT": 59
+        }
+      }
+    },
+    {
+      "check": "3. The outcome makes sense in FY2010-FY2013 loans",
+      "passed": true,
+      "detail": {
+        "unreadable_approval_dates": 0,
+        "unreadable_charge_off_dates": 0,
+        "charge_offs_before_approval": 0,
+        "share_with_a_charge_off_date_marked_CHGOFF": 1.0,
+        "train": {
+          "loans": 4574,
+          "charged_off_in_48_months": 134
+        },
+        "choose": {
+          "loans": 1780,
+          "charged_off_in_48_months": 70
+        },
+        "needed": {
+          "train": 100,
+          "choose": 30
+        }
+      }
+    },
+    {
+      "check": "2. Inputs and how often each is missing in training loans",
+      "passed": true,
+      "detail": {
+        "missing_share": {
+          "log_amount": 0.0,
+          "guaranteed_share": 0.0,
+          "interest_rate": 0.0,
+          "jobs_supported": 0.0,
+          "fixed_or_variable": 0.0,
+          "processing_method": 0.0,
+          "revolver": 0.0,
+          "business_type": 0.0,
+          "business_age": 0.0,
+          "franchise": 0.0,
+          "naics4": 0.0,
+          "state": 0.0,
+          "collateral": 0.0
+        },
+        "dropped": [],
+        "franchise_share_in_training": 0.0105
+      }
+    },
+    {
+      "check": "4. No single input gives the outcome away (training loans, each year held out in turn)",
+      "passed": true,
+      "detail": {
+        "auc_by_input": {
+          "log_amount": 0.5999,
+          "guaranteed_share": 0.5866,
+          "interest_rate": 0.6193,
+          "jobs_supported": 0.5781,
+          "fixed_or_variable": 0.522,
+          "processing_method": 0.6533,
+          "revolver": 0.4754,
+          "business_type": 0.473,
+          "business_age": 0.5613,
+          "franchise": 0.4642,
+          "naics4": 0.5207,
+          "state": 0.5475,
+          "collateral": 0.5598
+        },
+        "limit": 0.8
+      }
+    },
+    {
+      "check": "4. The model's FY2013 AUC isn't suspiciously high",
+      "passed": true,
+      "detail": {
+        "auc": 0.5723,
+        "limit": 0.9
+      }
+    },
+    {
+      "check": "Choosing settings: both best settings are inside their ranges",
+      "passed": true,
+      "detail": {
+        "B1_interest_rate_auc": 0.6253,
+        "B2_auc_by_C": {
+          "0.001": 0.6427,
+          "0.01": 0.6424,
+          "0.1": 0.6505,
+          "1": 0.6535,
+          "10": 0.6513,
+          "100": 0.6485
+        },
+        "model_auc_by_trees": {
+          "50": 0.5669,
+          "100": 0.5723,
+          "200": 0.5635,
+          "400": 0.5684,
+          "800": 0.5373,
+          "1600": 0.5131
+        },
+        "chosen": {
+          "C": 1,
+          "trees": 100
+        }
+      }
+    }
+  ]
+}
