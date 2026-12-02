@@ -32,8 +32,12 @@ uses the drivers' actual stop order, which the planners never see.
 ## Data
 
 The **[2021 Amazon Last Mile Routing Research Challenge](https://registry.opendata.aws/amazon-last-mile-challenges)**
-dataset ([paper](https://doi.org/10.1287/trsc.2022.1173), CC BY-NC 4.0). This is a non-commercial project, and
-the data isn't redistributed.
+dataset ([paper](https://doi.org/10.1287/trsc.2022.1173)).
+
+- **Licence:** "Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved." The data is provided under
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This is a non-commercial project. Only totals
+  are published, the data isn't redistributed, and Amazon doesn't endorse this project.
+- **Citation:** Merchan, Arora, Pachon, Konduri, Winkenbach, Parks and Noszek (2022), *Transportation Science*.
 
 - **Development:** 13 sample routes, used to check the code.
 - **Test:** all 3,052 routes in the evaluation files, with 430,179 stops. 28,354 stops (6.6%) had a delivery
