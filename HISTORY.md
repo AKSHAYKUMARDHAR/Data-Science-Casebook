@@ -40,7 +40,7 @@ matches them to the IDs here:
 
 I added project 19 after the first publication. Its commits were copied onto the end of this history, with their
 original messages and dates. Each one contains the same versions of 19's files as the private commit, and its first
-commit contains only the PRD. Their dates are earlier than the commit before them, because I built it while I was preparing the first publication.
+commit contains only the PRD. Some of them have earlier dates than the commits before them, because I built it before I published it.
 
 | Private | Public | Commit |
 |---|---|---|
@@ -56,3 +56,27 @@ commit contains only the PRD. Their dates are earlier than the commit before the
 | `dcfd934` | `b1d3a94` | 19 apparel keypoints: third check results and plan (240 epochs), before the scored run |
 | `a3fb57b` | `7a9a51c` | 19 apparel keypoints: scored once on 980 test photos (test 3 passes, tests 1 and 2 fail), case study and card |
 | `aa118df` | `0279a53` | 19 apparel keypoints: fix one phrase in the README |
+
+## Added on 2 December 2026: projects 14, 15 and 23
+
+I added these projects after the first publication. Their commits were copied onto the end of this history, in the order I
+made them, with their original messages and dates. Each one contains the same versions of the project's files as the
+private commit. Each project's first commit contains only its PRD. Some of them have earlier dates than the commits before them, because I built the projects before I published them.
+
+| Private | Public | Commit |
+|---|---|---|
+| `b01e66e` | `04b3365` | 14 mobility demand: PRD only, before any analysis code or trip counts |
+| `b868ca5` | `82f190a` | 14 mobility demand: analysis code and PRD clarification, before the scored run |
+| `4e3f9d3` | `d28582f` | 14 mobility demand: results, case study and card (forecast gate failed, route gate passed) |
+| `5e49faa` | `a4badd8` | 15 route planning: PRD only, before any planning code, evaluation download or results |
+| `84a73a8` | `11050e2` | 15 route planning: code and PRD note for review, NOT RUN |
+| `902f065` | `cb2b97a` | 15 route planning: check results on the 13 samples, before the scored run |
+| `0237164` | `a01e533` | 15 route planning: scored results, case study and card (1 of 3 tests passed, so it failed) |
+| `c60ffa7` | `a3589e0` | 23 shuttle network: PRD only, before any code or March-May data |
+| `1ff9a90` | `d7ecdc3` | 23 shuttle network: code for review, NOT RUN (no March-May data downloaded) |
+| `ad8149b` | `f9d0273` | 23 shuttle network: check results and plan, before May is downloaded |
+| `aeecf1f` | `0361710` | 23 shuttle network: scored on May (tests 1 and 3 fail, test 2 passes), case study and card |
+| `08f553b` | `ef4aecf` | 14 mobility demand: add the data terms |
+| `a688c4c` | `f2839a8` | 14 mobility demand: add what nyc.gov's terms of use say, before publishing |
+| `016a0e8` | `270f61f` | 15 route planning: quote Amazon's licence statement and cite the paper, before publishing |
+| `84be6ef` | `7b16076` | 23 shuttle network: add what nyc.gov's terms of use say, before publishing |
