@@ -24,7 +24,7 @@ def draw(out):
     fig, axes = plt.subplots(1, 2, figsize=(9.6, 3.6))
     for ax, key, title, label in ((axes[0], "auc", "Ranking risk (AUC)", "AUC on FY2014-FY2015 loans"),
                                   (axes[1], "caught", "Bad loans caught by declining 20%",
-                                   "Share of loans charged off within 48 months (%)")):
+                                   "Share of charged-off loans caught (%)")):
         values = [metrics["methods"][m]["auc"] if key == "auc" else 100 * metrics["methods"][m]["caught"]["20%"]
                   for m in methods]
         ax.barh([NAMES[m] for m in methods][::-1], values[::-1], color=[COLOURS[m] for m in methods][::-1], height=0.55)

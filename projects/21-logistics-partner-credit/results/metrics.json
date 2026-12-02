@@ -1,0 +1,309 @@
+{
+  "tests": {
+    "test_1": {
+      "better_simple_method": "B1",
+      "gain": -0.008357392392061569,
+      "ci90": [
+        -0.042307816895865685,
+        0.022008953761985892
+      ],
+      "passed": false
+    },
+    "test_2": {
+      "better_simple_method": "B1",
+      "gain": -0.05747126436781608,
+      "ci90": [
+        -0.11451633087223129,
+        0.0
+      ],
+      "passed": false
+    },
+    "test_3": {
+      "predicted": 184.53062723495918,
+      "actual": 261,
+      "ratio": 0.7070138974519509,
+      "passed": false
+    }
+  },
+  "methods": {
+    "B1": {
+      "auc": 0.6502978247672399,
+      "average_precision": 0.07866883863454709,
+      "caught": {
+        "10%": 0.21839080459770116,
+        "20%": 0.4061302681992337,
+        "30%": 0.5363984674329502
+      },
+      "dollars_caught": {
+        "10%": 0.07649590726579665,
+        "20%": 0.23436407770871567,
+        "30%": 0.347483959648033
+      }
+    },
+    "B2": {
+      "auc": 0.6427595423135565,
+      "average_precision": 0.06621665625225892,
+      "caught": {
+        "10%": 0.18007662835249041,
+        "20%": 0.32567049808429116,
+        "30%": 0.4789272030651341
+      },
+      "dollars_caught": {
+        "10%": 0.05867176182243079,
+        "20%": 0.1918900081959627,
+        "30%": 0.30567056295930733
+      }
+    },
+    "model": {
+      "auc": 0.6419404323751783,
+      "average_precision": 0.07225954270858329,
+      "caught": {
+        "10%": 0.19157088122605365,
+        "20%": 0.3486590038314176,
+        "30%": 0.4904214559386973
+      },
+      "dollars_caught": {
+        "10%": 0.12814303638991262,
+        "20%": 0.24480947504253783,
+        "30%": 0.3638738239675391
+      }
+    }
+  },
+  "counts": {
+    "test_loans": 5998,
+    "test_charged_off_in_48_months": 261,
+    "train_and_choose_loans": 6354,
+    "train_and_choose_charged_off": 204
+  },
+  "charge_off_rate_by_year": {
+    "2010": {
+      "loans": 1394,
+      "charge_off_rate": 0.03443328550932568
+    },
+    "2011": {
+      "loans": 1660,
+      "charge_off_rate": 0.02891566265060241
+    },
+    "2012": {
+      "loans": 1520,
+      "charge_off_rate": 0.025
+    },
+    "2013": {
+      "loans": 1780,
+      "charge_off_rate": 0.03932584269662921
+    },
+    "2014": {
+      "loans": 2610,
+      "charge_off_rate": 0.040229885057471264
+    },
+    "2015": {
+      "loans": 3388,
+      "charge_off_rate": 0.04604486422668241
+    }
+  },
+  "charge_off_rate_by_subsector": {
+    "FY2010-FY2013": {
+      "481": {
+        "loans": 79,
+        "charge_off_rate": 0.0379746835443038
+      },
+      "482": {
+        "loans": 5,
+        "charge_off_rate": 0.0
+      },
+      "483": {
+        "loans": 56,
+        "charge_off_rate": 0.03571428571428571
+      },
+      "484": {
+        "loans": 4084,
+        "charge_off_rate": 0.034524975514201764
+      },
+      "485": {
+        "loans": 549,
+        "charge_off_rate": 0.03460837887067395
+      },
+      "486": {
+        "loans": 7,
+        "charge_off_rate": 0.0
+      },
+      "487": {
+        "loans": 101,
+        "charge_off_rate": 0.009900990099009901
+      },
+      "488": {
+        "loans": 988,
+        "charge_off_rate": 0.027327935222672066
+      },
+      "491": {
+        "loans": 20,
+        "charge_off_rate": 0.0
+      },
+      "492": {
+        "loans": 288,
+        "charge_off_rate": 0.024305555555555556
+      },
+      "493": {
+        "loans": 177,
+        "charge_off_rate": 0.022598870056497175
+      }
+    },
+    "FY2014-FY2015": {
+      "481": {
+        "loans": 53,
+        "charge_off_rate": 0.05660377358490566
+      },
+      "482": {
+        "loans": 1,
+        "charge_off_rate": 0.0
+      },
+      "483": {
+        "loans": 13,
+        "charge_off_rate": 0.0
+      },
+      "484": {
+        "loans": 4363,
+        "charge_off_rate": 0.045152418060967224
+      },
+      "485": {
+        "loans": 466,
+        "charge_off_rate": 0.027896995708154508
+      },
+      "486": {
+        "loans": 14,
+        "charge_off_rate": 0.2857142857142857
+      },
+      "487": {
+        "loans": 60,
+        "charge_off_rate": 0.0
+      },
+      "488": {
+        "loans": 680,
+        "charge_off_rate": 0.04411764705882353
+      },
+      "491": {
+        "loans": 15,
+        "charge_off_rate": 0.13333333333333333
+      },
+      "492": {
+        "loans": 235,
+        "charge_off_rate": 0.029787234042553193
+      },
+      "493": {
+        "loans": 98,
+        "charge_off_rate": 0.05102040816326531
+      }
+    }
+  },
+  "model_by_tenth": [
+    {
+      "tenth": 1,
+      "loans": 600,
+      "predicted": 0.006825990383556858,
+      "actual": 0.018333333333333333
+    },
+    {
+      "tenth": 2,
+      "loans": 600,
+      "predicted": 0.009789123324145303,
+      "actual": 0.02
+    },
+    {
+      "tenth": 3,
+      "loans": 600,
+      "predicted": 0.012267856140856827,
+      "actual": 0.02666666666666667
+    },
+    {
+      "tenth": 4,
+      "loans": 600,
+      "predicted": 0.015270109272669776,
+      "actual": 0.028333333333333332
+    },
+    {
+      "tenth": 5,
+      "loans": 600,
+      "predicted": 0.018851654060937063,
+      "actual": 0.02666666666666667
+    },
+    {
+      "tenth": 6,
+      "loans": 600,
+      "predicted": 0.02280615753527805,
+      "actual": 0.06
+    },
+    {
+      "tenth": 7,
+      "loans": 600,
+      "predicted": 0.029398981185642346,
+      "actual": 0.041666666666666664
+    },
+    {
+      "tenth": 8,
+      "loans": 600,
+      "predicted": 0.03841822138475318,
+      "actual": 0.06166666666666667
+    },
+    {
+      "tenth": 9,
+      "loans": 599,
+      "predicted": 0.05401482031662774,
+      "actual": 0.07011686143572621
+    },
+    {
+      "tenth": 10,
+      "loans": 599,
+      "predicted": 0.10016509831818951,
+      "actual": 0.08180300500834725
+    }
+  ],
+  "importance_share": {
+    "log_amount": 0.2094,
+    "state": 0.2032,
+    "interest_rate": 0.1917,
+    "jobs_supported": 0.1212,
+    "guaranteed_share": 0.0649,
+    "collateral": 0.0609,
+    "naics4": 0.043,
+    "business_age": 0.029,
+    "business_type": 0.0274,
+    "processing_method": 0.0254,
+    "fixed_or_variable": 0.0128,
+    "revolver": 0.011,
+    "franchise": 0.0
+  },
+  "charge_offs_before_approval_in_test": 0,
+  "settings": {
+    "C": 1,
+    "trees": 100,
+    "inputs": [
+      "log_amount",
+      "guaranteed_share",
+      "interest_rate",
+      "jobs_supported",
+      "fixed_or_variable",
+      "processing_method",
+      "revolver",
+      "business_type",
+      "business_age",
+      "franchise",
+      "naics4",
+      "state",
+      "collateral"
+    ],
+    "scorecard_inputs": [
+      "log_amount",
+      "guaranteed_share",
+      "business_type",
+      "business_age",
+      "franchise",
+      "revolver",
+      "fixed_or_variable",
+      "collateral"
+    ]
+  },
+  "resamples_drawn_again": {
+    "test_1": 0,
+    "test_2": 0
+  }
+}

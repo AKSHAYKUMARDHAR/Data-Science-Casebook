@@ -1,0 +1,40 @@
+{
+  "n": 21,
+  "slug": "logistics-partner-credit",
+  "title": "Can loan records show which logistics businesses are likely to repay?",
+  "subtitle": "Ranking SBA-backed loans to US transport businesses, tested once on 5,998 loans from FY2014-FY2015",
+  "brief": {
+    "company": "Porter",
+    "title": "Supply Chain Optimization",
+    "level": "Advanced"
+  },
+  "summary": "All three tests failed. On loans it had never seen, a LightGBM model ranked risk slightly worse than the interest rate the lender charged (AUC 0.642 vs 0.650), and declining the riskiest 20% caught fewer bad loans (34.9% vs 40.6%). It also predicted 185 charge-offs when 261 happened, because they became more common after the years it learned from.",
+  "stats": [
+    {
+      "num": "0.642 vs 0.650",
+      "label": "AUC: LightGBM vs the interest rate the lender charged (it needed to be 0.03 higher)",
+      "warn": true
+    },
+    {
+      "num": "34.9% vs 40.6%",
+      "label": "of charged-off loans caught by declining the riskiest 20%: model vs interest rate",
+      "warn": true
+    },
+    {
+      "num": "185 vs 261",
+      "label": "charge-offs predicted vs actual: they became more common after the training years",
+      "warn": true
+    }
+  ],
+  "tags": [
+    "Credit risk",
+    "Logistics",
+    "LightGBM",
+    "Calibration",
+    "Pre-registration"
+  ],
+  "dataset": {
+    "name": "SBA 7(a) FOIA loan data, FY2010-FY2019 (U.S. Government Works)",
+    "url": "https://data.sba.gov/dataset/7a-504-foia"
+  }
+}
