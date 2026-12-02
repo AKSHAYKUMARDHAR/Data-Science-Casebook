@@ -1,6 +1,6 @@
 # Data Science Casebook
 
-Eleven data-science projects on real public data, including the ones that failed. Each starts from a problem
+Twelve data-science projects on real public data, including the ones that failed. Each starts from a problem
 brief in Scaler's DSML project catalogue. These are personal projects, built with Claude Code. They aren't
 affiliated with Scaler or any company named in a brief.
 
@@ -14,6 +14,7 @@ affiliated with Scaler or any company named in a brief.
 | 17 | [What should this viewer watch next?](projects/17-recommendation-engine/README.md) | **Failed.** The best personalised model scored 3% higher than showing what's popular now. It needed to score 20% higher. |
 | 18 | [Which card transactions should a fraud team check first?](projects/18-fraud-review/README.md) | **No pilot.** LightGBM caught 160 of 201 frauds. Two versions of logistic regression caught 164 and 165. |
 | 19 | [Can a small model find and measure key points on clothes it hasn't seen, in places it hasn't seen?](projects/19-apparel-keypoints/README.md) | **One of three tests passed.** It found 74.3% of key points, only 2.8 points more than copying them from the closest training outline. 59% of its measurements were within 5%, and it needed 80%. Its low confidence did pick out photos that need checking. |
+| 21 | [Can loan records show which logistics businesses are likely to repay?](projects/21-logistics-partner-credit/README.md) | **All three tests failed.** The interest rate the lender charged ranked risk slightly better than a LightGBM model (AUC 0.650 vs 0.642), and the model predicted 185 charge-offs when 261 happened. |
 | 22 | [Can we trust scores from public scam-message datasets?](projects/22-scam-benchmark-audit/README.md) | **A data check, with no overall pass or fail.** A model that saw only formatting got 85% of the words model's gain above chance. |
 | 23 | [Does an optimised shuttle network beat a simple one, and how many riders would need to switch?](projects/23-shuttle-network/README.md) | **One of three tests passed.** The optimised network reached 3.1% more trips than a simple greedy one, and it needed 5% more. About 74% of reachable trips would need to switch to fill half the seats. |
 | 24 | [Can a small model spot damaged sweetpotatoes from a source it hasn't seen?](projects/24-vegetable-quality/README.md) | **Two of three tests passed.** On grocery-store sweetpotatoes, it caught 49% of the views with damage. It needed to catch 80%. |
@@ -24,7 +25,7 @@ Some numbers are missing because the other projects aren't published.
 
 - **Each project has** a PRD, its code, saved results and a README that explains what happened.
 - **Corrections stay visible.** When I found a mistake, I explained it in the README or PRD.
-- **PRDs and Git:** for 14, 15, 18, 19, 22, 23 and 24, I committed the PRD before the code. For 01, 06, 12 and 17, the PRD was
+- **PRDs and Git:** for 14, 15, 18, 19, 21, 22, 23 and 24, I committed the PRD before the code. For 01, 06, 12 and 17, the PRD was
   committed together with the results, so Git can't show which came first. [HISTORY.md](HISTORY.md) explains how
   this repository was made, and what its dates can and can't show.
 

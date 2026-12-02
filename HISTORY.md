@@ -80,3 +80,14 @@ private commit. Each project's first commit contains only its PRD. Some of them 
 | `a688c4c` | `f2839a8` | 14 mobility demand: add what nyc.gov's terms of use say, before publishing |
 | `016a0e8` | `270f61f` | 15 route planning: quote Amazon's licence statement and cite the paper, before publishing |
 | `84be6ef` | `7b16076` | 23 shuttle network: add what nyc.gov's terms of use say, before publishing |
+
+## Added on 2 December 2026: project 21
+
+I added this project after the first publication. Its commits were copied onto the end of this history, in the order I made them, with their original messages and dates. Each one contains the same versions of the project's files as the private commit. Its first commit contains only the PRD.
+
+| Private | Public | Commit |
+|---|---|---|
+| `8f3823a` | `1a017fd` | 21 logistics partner credit: PRD only, before any code or loan file download |
+| `1c9340b` | `2de9953` | 21 logistics partner credit: code for review, NOT RUN (no loan file downloaded) |
+| `0e559c7` | `867d795` | 21 logistics partner credit: check results and plan, before the scored run |
+| `71f9f03` | `a4273e9` | 21 logistics partner credit: scored once on 5,998 FY2014-FY2015 loans (all three tests fail), case study and card |
