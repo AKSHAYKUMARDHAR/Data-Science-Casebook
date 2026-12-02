@@ -181,7 +181,7 @@ Gusseme and wyffels (2024), [DOI 10.5281/zenodo.10875542](https://doi.org/10.528
 - **How it would do with many more items.** There are only 20 test towels, 20 T-shirts and 9 shorts.
 - **Whether other models or more data would do better.** The final model was trained once, with one setup and
   one random seed.
-- **Which item is the item's own left or right.** The dataset's names depend on where the item is in the
+- **Which side is the item's own left or right.** The dataset's names depend on where the item is in the
   photo.
 
 ## Reproduce
